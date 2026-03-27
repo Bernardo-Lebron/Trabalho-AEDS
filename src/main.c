@@ -60,7 +60,7 @@ int main() {
         substituir_pior(populacao, m, filho);
         selecao_melhores(populacao, m, &indice1, &indice2);
         float erro_melhor = calcular_erro(pontos_x, pontos_y, n, populacao[indice1].a, populacao[indice1].b);
-        fprintf(out, "| Geracao %d: Fitness=%.4f   |   Erro=%.4f   |   a=%.4f   |   b=%.4f   |\n", i, populacao[indice1].fitness, erro_melhor, populacao[indice1].a, populacao[indice1].b);
+        fprintf(out, "| Geracao %d:  Fitness=%.4f   |   Erro=%.4f   |   a=%.4f   |   b=%.4f   |\n", i, populacao[indice1].fitness, erro_melhor, populacao[indice1].a, populacao[indice1].b);
     }
     fclose(out);
     
