@@ -40,3 +40,52 @@ void avaliar_populacao(Individuo *populacao, int m, float *pontos_x, float *pont
     }
     
 }
+
+void selecao_melhores(Individuo *populacao, int m, int *indice1, int *indice2) {
+
+    *indice1 = 0;
+    *indice2 = 1;
+
+    for (int i = 0; i < m; i++) {
+        if (populacao[i].fitness > populacao[*indice1].fitness) {
+            *indice2 = *indice1;
+            *indice1 = i;
+        } else if (populacao[i].fitness > populacao[*indice2].fitness) {
+            *indice2 = i;
+        }
+    }
+}
+
+Individuo crossover(Individuo *populacao, int indice1, int indice2) {
+
+    Individuo filho;
+
+    filho.a = populacao[indice1].a;
+    filho.b = populacao[indice2].b;
+    filho.fitness = 0;
+
+    return filho;
+}
+
+void mutacao(Individuo *filho) {
+
+    float delta = ((float)rand() / RAND_MAX) * 2.0 - 1.0;
+    float chance = (float)rand() / RAND_MAX;
+
+    if (chance < TAXA_MUTACAO) {
+        filho->a = filho->a + delta;
+        filho->b = filho->b + delta;
+    }
+}
+
+void substituir_pior(Individuo *populacao, int m, Individuo filho) {
+
+    int pior = 0;
+
+    for (int i = 0; i < m; i++) {
+        if (populacao[i].fitness < populacao[pior].fitness) {
+            pior = i;
+        }
+    }
+    populacao[pior] = filho;
+}

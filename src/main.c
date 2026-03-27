@@ -37,15 +37,32 @@ int main() {
     plotar_pontos(matriz, pontos_x, pontos_y, n);
     imprimir_matriz(matriz);
 
-    float erro = calcular_erro(pontos_x, pontos_y, n, valor_a, valor_b);
-    calcular_fitness(erro);
-
     Individuo populacao[m];
     
     srand(time(NULL));
     inicializar_populacao(populacao, m);
     avaliar_populacao(populacao, m, pontos_x, pontos_y, n);
 
+    int indice1, indice2;
 
+    FILE *out = fopen("output.dat", "w");
+    if (out == NULL) {
+        printf("Erro ao abrir output.dat\n");
+        return 1;
+    }
+
+    for (int i = 0; i < G; i++) {
+        selecao_melhores(populacao, m, &indice1, &indice2);
+        Individuo filho = crossover(populacao, indice1, indice2);
+        mutacao(&filho);
+        float erro = calcular_erro(pontos_x, pontos_y, n, filho.a, filho.b);
+        filho.fitness = calcular_fitness(erro);
+        substituir_pior(populacao, m, filho);
+
+        float erro_melhor = calcular_erro(pontos_x, pontos_y, n, populacao[indice1].a, populacao[indice1].b);
+        fprintf(out, "geracao %d: fitness=%.4f erro=%.4f a=%.4f b=%.4f\n", i, populacao[indice1].fitness, erro_melhor, populacao[indice1].a, populacao[indice1].b);
+    }
+    fclose(out);
+    
     return 0;
 }
