@@ -41,40 +41,65 @@ void avaliar_populacao(Individuo *populacao, int m, float *pontos_x, float *pont
     
 }
 
-void selecao_melhores(Individuo *populacao, int m, int *indice1, int *indice2) {
-
-    *indice1 = 0;
-    *indice2 = 1;
-
+void selecao_melhores(Individuo *populacao, int m, int *melhores, int k) {
+    
+    int selecionados[m];
     for (int i = 0; i < m; i++) {
-        if (populacao[i].fitness > populacao[*indice1].fitness) {
-            *indice2 = *indice1;
-            *indice1 = i;
-        } else if (populacao[i].fitness > populacao[*indice2].fitness) {
-            *indice2 = i;
-        }
+        selecionados[i] = 0;
+    }
+
+    for (int i = 0; i < k; i++) {
+        int melhor_atual = -1;
+        for (int j = 0; j < m; j++) {
+            if (selecionados[j] == 0) {
+                if (melhor_atual == -1 || populacao[j].fitness > populacao[melhor_atual].fitness) {
+                    melhor_atual = j;
+                }       
+            }
+        }   
+        melhores[i] = melhor_atual;
+        selecionados[melhor_atual] = 1;
+    }   
+}
+
+void crossover(Individuo *populacao, int m, int *melhores, float *pontos_x, float *pontos_y, int n) {
+
+    Individuo filho;
+    int pai1, pai2;
+
+    for (int i = 0; i < 6; i+=2) {
+        pai1 = melhores[i];
+        pai2 = melhores[i+1];
+        filho.a = populacao[pai1].a;
+        filho.b = populacao[pai2].b;
+        filho.fitness = calcular_fitness(calcular_erro(pontos_x, pontos_y, n, filho.a, filho.b));
+
+        int pior = 0;
+        for (int j = 0; j < m; j++)
+            if (populacao[j].fitness < populacao[pior].fitness)
+                pior = j;
+
+        if (filho.fitness > populacao[pior].fitness)
+            substituir_pior(populacao, m, filho);
     }
 }
 
-Individuo crossover(Individuo *populacao, int indice1, int indice2) {
-
-    Individuo filho;
-
-    filho.a = populacao[indice1].a;
-    filho.b = populacao[indice2].b;
-    filho.fitness = 0;
-
-    return filho;
-}
-
-void mutacao(Individuo *filho) {
+void mutacao(Individuo *populacao, int m) {
 
     float delta = ((float)rand() / RAND_MAX) * 2.0 - 1.0;
     float chance = (float)rand() / RAND_MAX;
+    int indice = rand() % m;
 
     if (chance < TAXA_MUTACAO) {
-        filho->a = filho->a + delta;
-        filho->b = filho->b + delta;
+        int onde = rand() % 3;
+        if (onde == 0) {
+            populacao[indice].a += delta;
+        } else if (onde == 1) {
+            populacao[indice].b += delta;
+        } else {
+            populacao[indice].a += delta;
+            populacao[indice].b += delta;
+        }
     }
 }
 

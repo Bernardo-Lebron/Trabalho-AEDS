@@ -43,24 +43,22 @@ int main() {
     inicializar_populacao(populacao, m);
     avaliar_populacao(populacao, m, pontos_x, pontos_y, n);
 
-    int indice1, indice2;
-
     FILE *out = fopen("output.dat", "w");
     if (out == NULL) {
         printf("Erro ao abrir output.dat\n");
         return 1;
     }
 
+    int melhores[6];
+
     for (int i = 0; i < G; i++) {
-        selecao_melhores(populacao, m, &indice1, &indice2);
-        Individuo filho = crossover(populacao, indice1, indice2);
-        mutacao(&filho);
-        float erro = calcular_erro(pontos_x, pontos_y, n, filho.a, filho.b);
-        filho.fitness = calcular_fitness(erro);
-        substituir_pior(populacao, m, filho);
-        selecao_melhores(populacao, m, &indice1, &indice2);
-        float erro_melhor = calcular_erro(pontos_x, pontos_y, n, populacao[indice1].a, populacao[indice1].b);
-        fprintf(out, "| Geracao %d:  Fitness=%.4f   |   Erro=%.4f   |   a=%.4f   |   b=%.4f   |\n", i, populacao[indice1].fitness, erro_melhor, populacao[indice1].a, populacao[indice1].b);
+        selecao_melhores(populacao, m, melhores, 6);
+        crossover(populacao, m, melhores, pontos_x, pontos_y, n);
+        mutacao(populacao, m);
+        avaliar_populacao(populacao, m, pontos_x, pontos_y, n);
+        selecao_melhores(populacao, m, melhores, 6);  
+        float erro_melhor = calcular_erro(pontos_x, pontos_y, n, populacao[melhores[0]].a, populacao[melhores[0]].b);
+        fprintf(out, "| Geracao %d:  Fitness=%.4f   |   Erro=%.4f   |   a=%.4f   |   b=%.4f   |\n", i, populacao[melhores[0]].fitness, erro_melhor, populacao[melhores[0]].a, populacao[melhores[0]].b);
     }
     fclose(out);
     
