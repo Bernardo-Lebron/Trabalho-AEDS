@@ -63,7 +63,7 @@ int main() {
         int largura_e = snprintf(NULL, 0, "%.4f", /* max erro */ 999.9999f);
         int largura_a = snprintf(NULL, 0, "%.4f", /* max a */ (float)A_MAX);
         int largura_b = snprintf(NULL, 0, "%.4f", /* max b */ (float)B_MAX);
-        fprintf(out, "| Geracao %*d:  Fitness=%*.4f   |   Erro=%*.4f   |   a=%*.4f   |   b=%*.4f   |\n", largura_g, i, largura_f, populacao[melhores[0]].fitness, largura_e, erro_melhor, largura_a, populacao[melhores[0]].a, largura_b, populacao[melhores[0]].b);
+        fprintf(out, "| Geracao %*d:  Fitness = %*.4f   |   Erro = %*.4f   |   a = %*.4f   |   b = %*.4f   |\n", largura_g, i, largura_f, populacao[melhores[0]].fitness, largura_e, erro_melhor, largura_a, populacao[melhores[0]].a, largura_b, populacao[melhores[0]].b);
     }
     
     fclose(out);

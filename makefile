@@ -11,7 +11,10 @@ $(NAME): $(OBJS)
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
+run: $(NAME)
+	./$(NAME)
+
 clean:
 	rm -f $(OBJS) $(NAME)
 
-.PHONY: clean
+.PHONY: clean run
