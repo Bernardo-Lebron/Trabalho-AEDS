@@ -58,9 +58,24 @@ int main() {
         avaliar_populacao(populacao, m, pontos_x, pontos_y, n);
         selecao_melhores(populacao, m, melhores, 6);  
         float erro_melhor = calcular_erro(pontos_x, pontos_y, n, populacao[melhores[0]].a, populacao[melhores[0]].b);
-        fprintf(out, "| Geracao %d:  Fitness=%.4f   |   Erro=%.4f   |   a=%.4f   |   b=%.4f   |\n", i, populacao[melhores[0]].fitness, erro_melhor, populacao[melhores[0]].a, populacao[melhores[0]].b);
+        int largura_g = snprintf(NULL, 0, "%d", G - 1);
+        int largura_f = snprintf(NULL, 0, "%.4f", /* max fitness */ 1.0f);
+        int largura_e = snprintf(NULL, 0, "%.4f", /* max erro */ 999.9999f);
+        int largura_a = snprintf(NULL, 0, "%.4f", /* max a */ (float)A_MAX);
+        int largura_b = snprintf(NULL, 0, "%.4f", /* max b */ (float)B_MAX);
+        fprintf(out, "| Geracao %*d:  Fitness=%*.4f   |   Erro=%*.4f   |   a=%*.4f   |   b=%*.4f   |\n", largura_g, i, largura_f, populacao[melhores[0]].fitness, largura_e, erro_melhor, largura_a, populacao[melhores[0]].a, largura_b, populacao[melhores[0]].b);
     }
+    
     fclose(out);
+
+    char matriz2[LINHAS][COLUNAS];
+    desenhar_matriz(matriz2);
+    plotar_funcao_char(matriz2, valor_a, valor_b, '.');          
+    plotar_funcao_char(matriz2, populacao[melhores[0]].a, populacao[melhores[0]].b, '*');
+    plotar_pontos(matriz2, pontos_x, pontos_y, n);
+    printf("\n. = reta original (%.2f x + %.2f)\n", valor_a, valor_b);
+    printf("* = reta encontrada pelo AG (%.4f x + %.4f)\n", populacao[melhores[0]].a, populacao[melhores[0]].b);
+    imprimir_matriz(matriz2);
     
     return 0;
 }

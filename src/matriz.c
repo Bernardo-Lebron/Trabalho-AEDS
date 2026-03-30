@@ -46,6 +46,16 @@ void plotar_pontos(char matriz[LINHAS][COLUNAS], float *px, float *py, int n) {
     }
 }
 
+void plotar_funcao_char(char matriz[LINHAS][COLUNAS], float a, float b, char simbolo) {
+    for (float x = X_MIN; x <= X_MAX; x += 0.1f) {
+        float y = a * x + b;
+        int col = (int)((x - X_MIN) * (COLUNAS - 1) / (X_MAX - X_MIN) + 0.5f);
+        int lin = (int)((Y_MAX - y) * (LINHAS - 1) / (Y_MAX - Y_MIN) + 0.5f);
+        if (lin >= 0 && lin < LINHAS && col >= 0 && col < COLUNAS)
+            matriz[lin][col] = simbolo;
+    }
+}
+
 void imprimir_matriz(char matriz[LINHAS][COLUNAS]) {
     
     int lin_zero = 19;
@@ -58,9 +68,17 @@ void imprimir_matriz(char matriz[LINHAS][COLUNAS]) {
         else
             printf("     ");
 
-        for (int j = 0; j < COLUNAS; j++)
-            printf("%c", matriz[i][j]);
-
+        for (int j = 0; j < COLUNAS; j++) {
+            char c = matriz[i][j];
+            if (c == '.')
+                printf(COR_VERDE "%c" COR_RESET, c);
+            else if (c == '*')
+                printf(COR_VERMELHO "%c" COR_RESET, c);
+            else if (c == 'o')
+                printf(COR_AZUL "%c" COR_RESET, c);
+            else
+                printf("%c", c);
+        }
         printf("\n");
     }
 
