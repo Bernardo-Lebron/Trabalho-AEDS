@@ -85,13 +85,13 @@ void crossover(Individuo *populacao, int m, int *melhores, float *pontos_x, floa
 }
 
 void mutacao(Individuo *populacao, int m) {
-
     float delta = ((float)rand() / RAND_MAX) * 2.0 - 1.0;
     float chance = (float)rand() / RAND_MAX;
     int indice = rand() % m;
 
     if (chance < TAXA_MUTACAO) {
         int onde = rand() % 3;
+
         if (onde == 0) {
             populacao[indice].a += delta;
         } else if (onde == 1) {
@@ -101,6 +101,16 @@ void mutacao(Individuo *populacao, int m) {
             populacao[indice].b += delta;
         }
     }
+
+    if (populacao[indice].a > A_MAX)
+        populacao[indice].a = A_MAX;
+    if (populacao[indice].a < A_MIN)
+        populacao[indice].a = A_MIN;
+
+    if (populacao[indice].b > B_MAX)
+        populacao[indice].b = B_MAX;
+    if (populacao[indice].b < B_MIN)
+        populacao[indice].b = B_MIN;
 }
 
 void substituir_pior(Individuo *populacao, int m, Individuo filho) {

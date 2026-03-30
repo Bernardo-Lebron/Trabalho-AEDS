@@ -22,7 +22,12 @@ int main() {
 
     fscanf(f, "%d %d %d", &n, &m, &G);
 
-    float pontos_x[n], pontos_y[n];
+    float *pontos_x = malloc(n * sizeof(float));
+    float *pontos_y  = malloc(n * sizeof(float));
+    if (pontos_x == NULL || pontos_y == NULL) {
+        printf("Erro ao alocar memória para os pontos\n");
+        return 1;
+    }
 
     for (int i = 0; i < n; i++) {
         fscanf(f, "%f %f", &pontos_x[i], &pontos_y[i]);
@@ -37,7 +42,13 @@ int main() {
     plotar_pontos(matriz, pontos_x, pontos_y, n);
     imprimir_matriz(matriz);
 
-    Individuo populacao[m];
+    Individuo *populacao = malloc(m * sizeof(Individuo));
+    if (populacao == NULL) {
+        printf("Erro ao alocar memória para a população\n");
+        free(pontos_x);
+        free(pontos_y);
+        return 1;
+    }
     
     srand(time(NULL));
     inicializar_populacao(populacao, m);
@@ -77,5 +88,9 @@ int main() {
     printf("* = reta encontrada pelo AG (%.4f x + %.4f)\n", populacao[melhores[0]].a, populacao[melhores[0]].b);
     imprimir_matriz(matriz2);
     
+    free(pontos_x);
+    free(pontos_y);
+    free(populacao);
+
     return 0;
 }
