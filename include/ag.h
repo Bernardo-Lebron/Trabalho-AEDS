@@ -5,7 +5,7 @@
 #define A_MAX  5.0
 #define B_MIN -10.0
 #define B_MAX  10.0
-#define TAXA_MUTACAO 0.3
+#define TAXA_MUTACAO 0.5
 
 typedef struct {
     float a;
