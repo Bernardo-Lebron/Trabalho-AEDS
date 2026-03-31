@@ -3,6 +3,7 @@
 Implementação de um Algoritmo Genético simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
 a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disciplina de Algoritmos e Estruturas de Dados I — CEFET-MG.
 
+&nbsp;
 
 ## 📋 Sumário
 
@@ -20,6 +21,7 @@ a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disc
 - Limitações do Programa
 - Considerações Finais
 
+&nbsp;
 
 ## 🤔 O que é um Algoritmo Genético?
 
@@ -29,6 +31,7 @@ Cada solução candidata é chamada de indivíduo, e sua qualidade é medida por
 
 Neste trabalho, o foco não está na teoria evolutiva em si, mas na forma como os conceitos de vetores, ponteiros, structs e modularização em C são aplicados para implementar esse processo de forma eficiente.
 
+&nbsp;
 
 ## 📂 Estrutura do Projeto
 
@@ -46,6 +49,7 @@ Neste trabalho, o foco não está na teoria evolutiva em si, mas na forma como o
 └── Makefile         # Script de compilação
 ```
 
+&nbsp;
 
 ## 🎯 Objetivos
 
@@ -53,6 +57,7 @@ O objetivo deste projeto é aplicar um algoritmo genético para encontrar os coe
 
 Além da análise do comportamento do algoritmo, o projeto também tem como objetivo aplicar e consolidar recursos da linguagem C, como **estruturas (`struct`)**, **ponteiros**, **alocação dinâmica de memória**, **funções modulares**, **vetores** e **manipulação de arquivos**, reforçando conceitos fundamentais de programação.
 
+&nbsp;
 
 ## 🧩 Descrição do Problema
 
@@ -74,6 +79,7 @@ fitness = 1.0 / (1.0 + MAE)
 
 Dessa forma, quanto menor o valor do erro, maior será o fitness do indivíduo, aumentando suas chances de ser selecionado nas próximas gerações.
 
+&nbsp;
 
 ## 💿 Estruturas de Dados
 
@@ -108,10 +114,13 @@ float *pontos_x = malloc(n * sizeof(float));
 float *pontos_y = malloc(n * sizeof(float));
 ```
 
+&nbsp;
 
-## Etapas do Algoritmo
+## 📝 Etapas do Algoritmo
 
 A SER IMPLEMENTADA
+
+&nbsp;
 
 ## 📊 Análise de Complexidade
 
@@ -130,7 +139,7 @@ Para os parâmetros padrão (`G = 500`, `m = 20`, `n = 30`), o total é de aprox
 
 O crescimento do algoritmo é linear em relação a cada parâmetro. Assim, dobrar o número de gerações (`G`), o tamanho da população (`m`) ou a quantidade de pontos (`n`) implica, aproximadamente, dobrar o tempo de execução. Configurações como `G = 100000` ou `m = 1000` podem resultar em execuções significativamente mais lentas, pois a complexidade escala diretamente com esses valores.
 
-
+&nbsp;
 
 ## 📥 Formato de Entrada e Saída
 
@@ -185,6 +194,7 @@ O programa imprime dois gráficos ASCII coloridos no terminal:
 
 <img width="600" height="500" alt="Captura de tela de 2026-03-31 17-11-44" src="https://github.com/user-attachments/assets/151ee148-4de0-49c3-b0c5-2a15d2e7bc2c" />
 
+&nbsp;
 
 ## 🔧 Compilação e Execução
 
@@ -199,14 +209,20 @@ Os exemplos disponibilizados possuem um arquivo Makefile que realiza todo o proc
 |  `make`                | Executa a compilação do programa utilizando o gcc, gerando os arquivos objeto e o executável      |
 |  `make run`            | Executa o programa após a compilação                                                              |
 
-
+&nbsp;
 
 
 ## 🧪 Experimentos e Resultados
 
+&nbsp;
+
 ## 📈 Discussão sobre o Comportamento do Erro
 
-## Limitações do Programa
+&nbsp;
+
+## ⛔ Limitações do Programa
+
+&nbsp;
 
 ## 🏁 Considerações Finais
 
