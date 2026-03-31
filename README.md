@@ -1,155 +1,117 @@
 # Algoritmo Genético para Ajuste de Função Linear
 
-Implementação de um Algoritmo Genético (AG) simplificado para ajuste de parâmetros de uma função linear y = ax + b 
+Implementação de um Algoritmo Genético simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
 a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disciplina de Algoritmos e Estruturas de Dados I — CEFET-MG.
+
 
 ## 📋 Sumário
 
-- Objetivos e Motivação
+- O que é um Algoritmo Genético
+- Estrutura do Projeto
+- Objetivos
 - Descrição do Problema
-- Estruturas de Dados
+- Estrutura de Dados
 - Etapas do Algoritmo
 - Análise de Complexidade
-- Estrutura do Projeto
 - Formato de Entrada e Saída
 - Compilação e Execução
 - Experimentos e Resultados
-- Discussão sobre o Comportamento do Erro
+- Discussão sobre o Comportamento 
+- Limitações do Programa
 - Considerações Finais
 
-## 🎯 Objetivos e Motivação
 
-<p>O objetivo deste trabalho é implementar um Algoritmo Genético (AG) simplificado capaz de estimar os parâmetros <code>a</code> e <code>b</code> de uma
-função linear <code> ŷ = ax + b </code>, encontrando a reta que melhor se ajusta a um conjunto de pontos bidimensionais fornecidos como entrada.
-</p>
-<p>Cada indivíduo da população representa uma solução candidata — uma combinação de (a, b) avaliada pelo Erro Médio Absoluto (MAE) em
-relação aos pontos reais. Ao longo das gerações, as soluções são selecionadas, recombinadas e mutadas, simulando um processo 
-evolutivo que conduz a população a retas cada vez mais próximas da ideal.
-</p>
-<p>Além do objetivo computacional, o projeto aplica na prática conceitos centrais da disciplina: alocação dinâmica de memória, 
-modularização em C, análise de complexidade e implementação de heurísticas de otimização — incluindo a análise do comportamento 
-do algoritmo sob diferentes cenários, como dados com ruído e presença de outliers.
-</p>
+## 🤔 O que é um Algoritmo Genético?
 
-## 📐 Descrição do Problema
+Algoritmos Genéticos (AG) pertencem à classe das meta-heurísticas de busca e otimização, inspirados nos princípios da seleção natural. A ideia central é manter uma população de soluções candidatas que evoluem ao longo de gerações, combinando as melhores soluções e introduzindo variações aleatórias para explorar o espaço de busca.
 
-Dado um conjunto de observações:
+Cada solução candidata é chamada de indivíduo, e sua qualidade é medida por uma função de fitness — quanto maior o fitness, melhor a solução. A cada geração, os melhores indivíduos são selecionados para gerar novos indivíduos via crossover (combinação de parâmetros) e mutação (variação aleatória), substituindo os piores da população.
+
+Neste trabalho, o foco não está na teoria evolutiva em si, mas na forma como os conceitos de vetores, ponteiros, structs e modularização em C são aplicados para implementar esse processo de forma eficiente.
+
+
+## 📂 Estrutura do Projeto
 
 ```
-D = {(x₁, y₁), (x₂, y₂), ..., (xₙ, yₙ)}
+.
+├── src/
+│   ├── main.c       # Ponto de entrada, leitura de dados e ciclo evolutivo
+│   ├── ag.c         # Implementação das funções do algoritmo genético
+│   └── matriz.c     # Visualização gráfica no terminal
+├── include/
+│   ├── ag.h         # Declarações, structs e constantes do AG
+│   └── matriz.h     # Declarações e constantes da visualização
+├── input.dat        # Arquivo de entrada com os dados
+├── output.dat       # Arquivo de saída gerado a cada execução
+└── Makefile         # Script de compilação
 ```
 
-cada indivíduo da população representa uma reta candidata `ŷ = ax + b`. O erro de um indivíduo é medido como a discrepância vertical média entre os pontos reais e os valores estimados pela reta.
 
-### Função de Erro (MAE)
+## 🎯 Objetivos
 
-Para cada indivíduo `(a, b)`:
+O objetivo deste projeto é aplicar um algoritmo genético para encontrar os coeficientes de uma reta que melhor se ajusta a um conjunto de pontos amostrais. Para isso, o algoritmo busca minimizar o erro entre os valores reais e os valores estimados pela função linear, utilizando processos evolutivos como seleção, cruzamento e mutação.
+
+Além da análise do comportamento do algoritmo, o projeto também tem como objetivo aplicar e consolidar recursos da linguagem C, como **estruturas (`struct`)**, **ponteiros**, **alocação dinâmica de memória**, **funções modulares**, **vetores** e **manipulação de arquivos**, reforçando conceitos fundamentais de programação.
+
+
+## 🧩 Descrição do Problema
+
+Dado um conjunto de pontos ``D = {(x1,y1), (x2,y2), ..., (xn,yn)}``,  o objetivo é encontrar os parâmetros ``a`` (coeficiente angular) e ``b`` (coeficiente linear) de uma reta da forma ``ŷ = ax + b`` que melhor se ajuste a esses pontos.
+
+Cada indivíduo da população representa uma reta candidata, definida por um par **(a, b)**. A qualidade de cada solução é avaliada por meio do **Erro Absoluto Médio (MAE)**, calculado pela expressão:
 
 ```
-eᵢ = yᵢ - ŷᵢ = yᵢ - (a·xᵢ + b)
-
-MAE = (1/n) · Σ |eᵢ|
+MAE = (1/n) * Σ |yi - (a*xi + b)|
 ```
 
-### Função de Fitness
+O MAE foi escolhido por fornecer uma medida clara e proporcional da diferença entre os valores reais e os valores estimados pela reta, permitindo avaliar com precisão a qualidade do ajuste.
+
+O valor obtido pelo MAE é então utilizado no cálculo da função de fitness, responsável por determinar a aptidão de cada indivíduo na população:
 
 ```
-fitness = 1 / (1 + MAE)
+fitness = 1.0 / (1.0 + MAE)
 ```
 
-Quanto menor o erro, mais próximo de `1` é o fitness. Indivíduos com fitness maior têm melhor adaptação ao conjunto de dados.
+Dessa forma, quanto menor o valor do erro, maior será o fitness do indivíduo, aumentando suas chances de ser selecionado nas próximas gerações.
 
 
-## 🗂 Estruturas de Dados
+## 💿 Estruturas de Dados
 
-### Indivíduo (`Individuo`)
+### Indivíduo
 
-Cada indivíduo da população é representado por uma `struct` contendo os parâmetros da reta candidata e seu fitness:
+Cada solução candidata é representada pela seguinte estrutura:
 
 ```c
 typedef struct {
     float a;        // coeficiente angular
     float b;        // coeficiente linear
-    float fitness;  // qualidade do indivíduo
+    float fitness;  // qualidade da solução (calculada a partir do erro)
 } Individuo;
 ```
 
 ### População
 
-A população é armazenada como um **vetor dinâmico de `m` indivíduos**, alocado via `malloc`:
+A população é um vetor de m indivíduos alocado dinamicamente:
 
 ```c
 Individuo *populacao = malloc(m * sizeof(Individuo));
 ```
 
-Essa estrutura equivale a uma matriz `m × 3` (campos `a`, `b`, `fitness`), em que cada linha corresponde a um indivíduo.
+Cada posição do vetor armazena os parâmetros a e b e o valor de fitness correspondente, equivalendo a uma linha de uma matriz m × 2 com vetor auxiliar de fitness integrado.
 
-### Pontos do Conjunto de Dados
+### Conjunto de pontos
 
-Os pontos de entrada são armazenados em dois vetores separados de floats:
+Os pontos de entrada são armazenados em dois vetores alocados dinamicamente:
 
 ```c
 float *pontos_x = malloc(n * sizeof(float));
-float *pontos_y  = malloc(n * sizeof(float));
+float *pontos_y = malloc(n * sizeof(float));
 ```
 
-### Limites dos Parâmetros
 
-Os limites de busca para `a` e `b` são definidos como constantes no cabeçalho `ag.h`:
+## Etapas do Algoritmo
 
-| Parâmetro | Mínimo | Máximo |
-|-----------|--------|--------|
-| `a`       | -5.0   | +5.0   |
-| `b`       | -10.0  | +10.0  |
-
-
-## ⚙️ Etapas do Algoritmo
-
-### 1. Inicialização
-
-A população inicial é gerada com valores aleatórios dentro dos limites definidos para `a` e `b`:
-
-```c
-populacao[i].a = A_MIN + ((float)rand() / RAND_MAX) * (A_MAX - A_MIN);
-populacao[i].b = B_MIN + ((float)rand() / RAND_MAX) * (B_MAX - B_MIN);
-```
-
-### 2. Avaliação
-
-Para cada indivíduo, calcula-se o MAE em relação a todos os `n` pontos e o fitness correspondente. Essa etapa é executada uma vez na inicialização e ao final de cada geração.
-
-### 3. Seleção
-
-Os `k = 6` melhores indivíduos são selecionados com base no fitness (seleção por ranking). O algoritmo percorre a população marcando os já selecionados, garantindo a escolha dos `k` mais aptos sem repetição.
-
-### 4. Crossover
-
-A cada 2 pais dentre os 6 selecionados, é gerado 1 filho pela combinação dos parâmetros:
-
-```
-Pai 1: (a₁, b₁)
-Pai 2: (a₂, b₂)
-Filho: (a₁, b₂)   ← herda 'a' do pai 1 e 'b' do pai 2
-```
-
-O filho substitui o **pior indivíduo** da população atual, mas somente se seu fitness for superior ao do pior.
-
-### 5. Mutação
-
-Com probabilidade `TAXA_MUTACAO = 0.5`, um indivíduo aleatório da população sofre uma pequena perturbação `δ ∈ [-1, 1]` em `a`, `b` ou em ambos:
-
-```c
-populacao[indice].a += delta;  // onde == 0
-populacao[indice].b += delta;  // onde == 1
-// ou ambos                    // onde == 2
-```
-
-Os valores são clipados aos limites definidos após a mutação.
-
-### 6. Repetição por G Gerações
-
-O ciclo **Seleção → Crossover → Mutação → Avaliação** se repete por `G` gerações. A cada iteração, o melhor indivíduo da geração é registrado no arquivo de saída.
-
+A SER IMPLEMENTADA
 
 ## 📊 Análise de Complexidade
 
@@ -164,24 +126,10 @@ O ciclo **Seleção → Crossover → Mutação → Avaliação** se repete por 
 | **Ciclo por geração**   | **O(m·n)**   | Dominado pela avaliação da população                                   |
 | **Total (G gerações)**  | **O(G·m·n)** | G repetições do ciclo completo                                         |
 
-Para a configuração padrão (`n=30`, `m=20`, `G=500`): **300.000 operações de avaliação**, o que é computacionalmente leve e executa em tempo desprezível.
+Para os parâmetros padrão (`G = 500`, `m = 20`, `n = 30`), o total é de aproximadamente **300.000 operações**, resultando em tempo de execução de frações de segundo.
 
+O crescimento do algoritmo é linear em relação a cada parâmetro. Assim, dobrar o número de gerações (`G`), o tamanho da população (`m`) ou a quantidade de pontos (`n`) implica, aproximadamente, dobrar o tempo de execução. Configurações como `G = 100000` ou `m = 1000` podem resultar em execuções significativamente mais lentas, pois a complexidade escala diretamente com esses valores.
 
-## 📁 Estrutura do Projeto
-
-```
-.
-├── include/
-│   ├── ag.h          # Constantes, tipos e protótipos do AG
-│   └── matriz.h      # Constantes e protótipos da visualização
-├── src/
-│   ├── main.c        # Ponto de entrada e fluxo principal
-│   ├── ag.c          # Implementação do Algoritmo Genético
-│   └── matriz.c      # Implementação da visualização ASCII
-├── input.dat         # Arquivo de entrada com os pontos
-├── output.dat        # Arquivo de saída gerado na execução
-└── Makefile          # Script de compilação
-```
 
 
 ## 📥 Formato de Entrada e Saída
@@ -228,78 +176,37 @@ A cada geração, é registrada uma linha com os dados do melhor indivíduo:
 
 O programa imprime dois gráficos ASCII coloridos no terminal:
 
+
+
 1. **Antes da evolução:** os pontos de entrada `o` e a reta original `.`
-2. **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
+<img width="600" height="500" alt="Captura de tela de 2026-03-31 17-11-11" src="https://github.com/user-attachments/assets/35058861-30a5-4732-9b80-9b2a53d541a1" />
+
+3. **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
+
+<img width="600" height="500" alt="Captura de tela de 2026-03-31 17-11-44" src="https://github.com/user-attachments/assets/151ee148-4de0-49c3-b0c5-2a15d2e7bc2c" />
 
 
 ## 🔧 Compilação e Execução
 
+
 > ⚠️ **Requisito:** ambiente Linux (Ubuntu ou Zorin). Necessário ter `gcc` e `make` instalados.
 
-### Compilar
+Os exemplos disponibilizados possuem um arquivo Makefile que realiza todo o procedimento de compilação e execução. Para tanto, temos as seguintes diretrizes de execução:
 
-```bash
-make
-```
+| Comando                |  Função                                                                                           |                     
+| -----------------------| ------------------------------------------------------------------------------------------------- |
+|  `make clean`          | Remove os arquivos objeto (`.o`) e o executável gerados na última compilação                      |
+|  `make`                | Executa a compilação do programa utilizando o gcc, gerando os arquivos objeto e o executável      |
+|  `make run`            | Executa o programa após a compilação                                                              |
 
-### Compilar e executar
 
-```bash
-make run
-```
 
-### Limpar arquivos gerados
-
-```bash
-make clean
-```
-
-### Compilação manual (alternativa)
-
-```bash
-gcc -Wall -Wextra -std=c17 -I./include -o programa src/main.c src/matriz.c src/ag.c -lm
-./programa
-```
 
 ## 🧪 Experimentos e Resultados
 
-Foram realizados testes com a configuração padrão do `input.dat`:
-
-- **Reta alvo:** `f(x) = 0.50x + 2.30`
-- **Pontos:** 30 observações, incluindo 9 pontos com ruído (fora da tendência linear)
-- **Configuração:** `m = 20` indivíduos, `G = 500` gerações
-
-### Resultado Típico
-
-| Métrica          | Valor encontrado |
-|------------------|-----------------|
-| Coeficiente `a`  | ≈ 0.50          |
-| Coeficiente `b`  | ≈ 2.30          |
-| MAE final        | < 0.10          |
-| Fitness final    | > 0.90          |
-
-O AG consegue convergir para valores muito próximos da reta original mesmo com a presença de pontos ruidosos no conjunto de dados, demonstrando a robustez da abordagem heurística.
-
-
 ## 📈 Discussão sobre o Comportamento do Erro
 
-Ao longo das gerações, observa-se o seguinte padrão típico de evolução:
-
-- **Gerações iniciais (0–50):** queda acentuada do erro, pois a população está distribuída aleatoriamente no espaço de busca e os operadores genéticos rapidamente eliminam as soluções mais distantes da reta ideal.
-
-- **Gerações intermediárias (50–300):** a taxa de melhoria desacelera. A população começa a convergir em torno de uma região promissora do espaço `(a, b)`, e as mutações passam a ter papel fundamental para escapar de possíveis ótimos locais.
-
-- **Gerações finais (300–500):** o erro se estabiliza em valores baixos, com pequenas oscilações introduzidas pela mutação. A `TAXA_MUTACAO = 0.5` mantém diversidade suficiente para que o algoritmo não fique preso em um único ponto.
-
-A presença de pontos ruidosos (fora da tendência linear) eleva o piso mínimo do erro, o que é esperado: o MAE mede o desvio médio em relação a *todos* os pontos, incluindo os outliers. Ainda assim, o AG encontra a reta que melhor representa o comportamento *global* do conjunto.
-
----
+## Limitações do Programa
 
 ## 🏁 Considerações Finais
 
-Este trabalho demonstrou na prática como um Algoritmo Genético simplificado é capaz de resolver um problema de ajuste de parâmetros de forma eficiente, com uma implementação modular e de baixo custo computacional. As principais lições obtidas foram:
-
-- A função de fitness baseada no inverso do erro direciona consistentemente a busca para soluções melhores.
-- A taxa de mutação de 50% mostrou-se adequada para manter diversidade sem impedir a convergência.
-- A modularização em `ag.c` e `matriz.c` facilita a manutenção e o entendimento do código.
-- A análise de complexidade confirma que o custo total é **O(G·m·n)**, linear em todos os parâmetros de configuração.
