@@ -6,7 +6,7 @@ a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disc
 
 ## 📋 Sumário
 
-- O que é um Algoritmo Genético
+- O que é um Algoritmo Genético?
 - Estrutura do Projeto
 - Objetivos
 - Descrição do Problema
