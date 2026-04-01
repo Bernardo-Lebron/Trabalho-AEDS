@@ -357,6 +357,9 @@ Caso um ponto do dataset coincida com a posição da reta, o símbolo do ponto (
 
 ## 🏁 Considerações Finais
 
-O desenvolvimento deste projeto permitiu aplicar, na prática, conceitos fundamentais da disciplina de Algoritmos e Estruturas de Dados I, integrando conhecimentos da linguagem C com técnicas de otimização inspiradas em processos evolutivos. A implementação do algoritmo genético mostrou-se eficiente para o ajuste de uma função linear, apresentando excelente desempenho em cenários com baixo ruído e resultados satisfatórios mesmo na presença de outliers e maior dispersão dos dados. Os experimentos realizados evidenciaram a capacidade do algoritmo de convergir para valores próximos da reta de referência, especialmente no coeficiente angular, além de demonstrar a influência direta da qualidade do dataset no desempenho final do modelo.
+Este trabalho demonstrou na prática como um Algoritmo Genético simplificado é capaz de resolver um problema de ajuste de parâmetros de forma eficiente, com uma implementação modular e de baixo custo computacional. As principais lições obtidas foram:
 
-Além dos resultados obtidos, o projeto foi importante para consolidar conhecimentos essenciais de programação, como uso de structs, vetores, ponteiros, alocação dinâmica de memória, modularização do código e manipulação de arquivos. Também foi possível analisar, de forma prática, o comportamento do algoritmo ao longo das gerações, suas limitações frente a dados altamente dispersos e o impacto das escolhas de implementação no processo de convergência. De maneira geral, o trabalho cumpriu os objetivos propostos, proporcionando uma experiência aplicada tanto em estruturas de dados quanto em técnicas heurísticas de busca e otimização.
+- A função de fitness baseada no inverso do erro direciona consistentemente a busca para soluções melhores.
+- A taxa de mutação de 50% mostrou-se adequada para manter diversidade sem impedir a convergência.
+- A modularização em `ag.c` e `matriz.c` facilita a manutenção e o entendimento do código.
+- A análise de complexidade confirma que o custo total é **O(G·m·n)**, linear em todos os parâmetros de configuração.
