@@ -35,18 +35,22 @@ Neste trabalho, o foco não está na teoria evolutiva em si, mas na forma como o
 
 ## 📂 Estrutura do Projeto
 
-```
+```bash
 .
-├── src/
-│   ├── main.c       # Ponto de entrada, leitura de dados e ciclo evolutivo
-│   ├── ag.c         # Implementação das funções do algoritmo genético
-│   └── matriz.c     # Visualização gráfica no terminal
+├── build/
+│   ├── objects/     # Arquivos objeto (.o) gerados na compilação
+│   └── app          # Executável final do programa
 ├── include/
-│   ├── ag.h         # Declarações, structs e constantes do AG
+│   ├── ag.h         # Declarações, structs e constantes do algoritmo genético
 │   └── matriz.h     # Declarações e constantes da visualização
+├── src/
+│   ├── ag.c         # Implementação das funções do algoritmo genético
+│   ├── main.c       # Ponto de entrada, leitura de dados e ciclo evolutivo
+│   └── matriz.c     # Funções de visualização gráfica no terminal
 ├── input.dat        # Arquivo de entrada com os dados
 ├── output.dat       # Arquivo de saída gerado a cada execução
-└── Makefile         # Script de compilação
+├── makefile         # Script de compilação e automação
+└── README.md        # Documentação do projeto
 ```
 
 &nbsp;
@@ -175,10 +179,10 @@ A reta alvo utilizada nos testes foi `f(x) = 0.50x + 2.30`.
 A cada geração, é registrada uma linha com os dados do melhor indivíduo:
 
 ```
-| Geracao   0:  Fitness = 0.3421   |   Erro = 1.9230   |   a = 1.2341   |   b = -3.1200   |
-| Geracao   1:  Fitness = 0.4102   |   Erro = 1.4372   |   a = 0.8910   |   b =  1.4500   |
+| Geracao   0:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
+| Geracao   1:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
 ...
-| Geracao 499:  Fitness = 0.9871   |   Erro = 0.0131   |   a = 0.5003   |   b =  2.2987   |
+| Geracao 499:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
 ```
 
 ### Saída Visual — Terminal
@@ -187,13 +191,17 @@ O programa imprime dois gráficos ASCII coloridos no terminal:
 
 
 
-1. **Antes da evolução:** os pontos de entrada `o` (azul) e a reta original `.` (verde)
-<img width="600" height="500" alt="Captura de tela de 2026-04-01 09-53-53" src="https://github.com/user-attachments/assets/f0888c46-1ca2-424b-903a-c4380e430dfb" />
+ **Antes da evolução:** os pontos de entrada `o` (azul) e a reta original `.` (verde)
+
+<img width="500" height="500" alt="Captura de tela de 2026-04-01 12-16-48" src="https://github.com/user-attachments/assets/8090bcbd-2069-48ea-b685-cbb3da494e48" />
+
+&nbsp;
 
 
-3. **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
+ **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
 
-<img width="600" height="500" alt="Captura de tela de 2026-04-01 09-54-28" src="https://github.com/user-attachments/assets/81b0e571-2c41-482c-abb6-edac561328d9" />
+<img width="500" height="500" alt="Captura de tela de 2026-04-01 12-17-05" src="https://github.com/user-attachments/assets/b77f7b4f-eb00-4a20-b710-1690d40846fb" />
+
 
 &nbsp;
 
@@ -206,24 +214,149 @@ Os exemplos disponibilizados possuem um arquivo Makefile que realiza todo o proc
 
 | Comando                |  Função                                                                                           |                     
 | -----------------------| ------------------------------------------------------------------------------------------------- |
-|  `make clean`          | Remove os arquivos objeto (`.o`) e o executável gerados na última compilação                      |
-|  `make`                | Executa a compilação do programa utilizando o gcc, gerando os arquivos objeto e o executável      |
-|  `make run`            | Executa o programa após a compilação                                                              |
+|  `make clean`          | Apaga a última compilação realizada contida na pasta build                                        |
+|  `make`                | Executa a compilação do programa utilizando o gcc, e o resultado vai para a pasta build           |
+|  `make run`            | Executa o programa da pasta build após a realização da compilação                                 |
 
 &nbsp;
 
 
 ## 🧪 Experimentos e Resultados
 
+Foram realizados múltiplos experimentos variando as configurações do algoritmo e o dataset utilizado. A reta real usada como referência em todos os experimentos foi ``y = 0.5x + 2.3``.
+
+Os testes foram divididos em três cenários distintos para avaliar a robustez do algoritmo frente a ruídos e dispersões:
+
 &nbsp;
 
-## 📈 Discussão sobre o Comportamento do Erro
+### Input 1 (Baixo Ruído):
+
+**Comportamento:**  
+O algoritmo apresentou a melhor performance de aproximação, com uma evolução de aptidão consistente.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e888da9b-9764-47ba-8792-2369f345a206" width="500" />
+  <img src="https://github.com/user-attachments/assets/4e1acfea-2dc8-4eaa-a768-0be553e72fd6" width="500" />
+</p>
+
+**Fitness e Erro:**  
+Atingiu um ``Fitness de 0.9277`` e um ``Erro de 0.0780``.
+
+**Resultado Final:**  
+Os coeficientes encontrados foram ``a = 0.4997`` e ``b = 2.2634``.
+
+**Conclusão:**  
+Com pontos muito próximos à reta original, o algoritmo convergiu com certa precisão para os parâmetros reais (``a=0.5, b=2.3``).
+
+&nbsp;
+
+### Input 2 (Ruído Médio e Outliers):
+
+**Comportamento:**  
+A presença de ruídos e outliers elevou o erro residual em comparação ao primeiro teste, refletindo-se em uma aptidão menor.
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/2e396602-4218-43af-8c0c-5722c43e87ab" width="500"/>
+    <img src="https://github.com/user-attachments/assets/68daa03a-2f46-4ddb-a8ed-5e1e5eb49dd8" width="500"/>
+</p>
+
+**Fitness e Erro:**  
+O sistema estabilizou com um ``Fitness de 0.4646`` e um ``Erro de 1.1526``.
+
+**Resultado Final:**  
+Os valores obtidos foram ``a = 0.4931`` e ``b = 2.2768``.
+
+**Conclusão:**  
+Mesmo com interferências, o algoritmo demonstrou robustez ao manter o coeficiente angular (``a``) muito próximo do ideal, embora o fitness reduzido indique o esforço do modelo para acomodar os pontos dispersos.
+
+&nbsp;
+
+### Input 3 (Alta Dispersão):
+
+**Comportamento:**  
+Este dataset apresentou o maior desafio, com pontos significativamente distantes da reta de referência.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/90595d25-c984-40c7-9ab7-7b849bd879d3" width="500"/>
+    <img src="https://github.com/user-attachments/assets/945a105b-e9c3-4fb9-a6bc-9e09b8cc4cee" width="500"/>
+
+</p>
+
+**Fitness e Erro:**  
+Resultou no menor desempenho, com ``Fitness de 0.1574`` e ``Erro de 5.3517``.
+
+**Resultado Final:**  
+Os parâmetros encontrados foram ``a = 0.4550`` e ``b = -0.2759``.
+
+**Conclusão:**  
+A alta dispersão impediu uma recuperação precisa do coeficiente linear (``b``), resultando em um fitness baixo que reflete a dificuldade de ajuste linear em dados com variância extrema.
+
+## Resumo Comparativo dos Resultados Finais
+
+| Dataset | Fitness Final | Erro Final | Valor de a (Ref: 0.5) | Valor de b (Ref: 2.3) |
+|----------|--------------:|-----------:|----------------------:|----------------------:|
+| Input 1  | 0.9277        | 0.0780     | 0.4997                | 2.2634                |
+| Input 2  | 0.4646        | 1.1526     | 0.4931                | 2.2768                |
+| Input 3  | 0.1574        | 5.3517     | 0.4550                | -0.2759               |
+
+
+&nbsp;
+
+## 📈 Discussão sobre o Comportamento
+
+### Estagnação e Saltos de Evolução
+
+Em todas as execuções, observou-se que o algoritmo permanece estável por longas sequências de gerações, evoluindo apenas quando a mutação introduz uma variação benéfica. No Input 1, por exemplo, o fitness permaneceu estagnado em ``0.4128`` da geração 31 até a 92, saltando para ``0.6705`` apenas na geração 93. Esse comportamento é característico de AGs onde a evolução depende da exploração do espaço de busca via mutação para escapar de platôs de otimização local.
+
+### Sensibilidade ao Ruído e Outliers
+
+O algoritmo demonstrou alta sensibilidade à qualidade dos dados de entrada. No Input 1 (baixo ruído), o fitness atingiu o excelente patamar de ``0.9277``. Já no Input 2, a presença de ruídos e outliers limitou o fitness máximo a ``0.4646``. Como a função de aptidão busca minimizar o erro médio, dados muito dispersos impedem que o fitness se aproxime de 1.0, mesmo que a reta encontrada represente bem a tendência central dos pontos.
+
+### Dinâmica da Mutação e Regressões
+
+A mutação atuou como o motor da melhoria, mas também causou regressões temporárias, simulando um comportamento biológico real. No Input 1, observou-se o fitness cair de ``0.8206`` (geração 152) para ``0.8204`` (geração 153). A resiliência do algoritmo permitiu a recuperação rápida, saltando para ``0.8901`` na geração 156. A estratégia de substituir apenas o pior indivíduo garantiu que essas mutações prejudiciais não descartassem as melhores soluções já encontradas.
+
+### Impacto da Dispersão Extrema (Input 3)
+
+O Input 3 revelou os limites do modelo frente a dados com alta variância. O fitness estabilizou em um valor muito baixo (``0.1574``), e o coeficiente linear final (``-0.2759``) distanciou-se significativamente do valor real (``2.3``). Isso indica que, em cenários de alta dispersão, a pressão seletiva pode ter dificuldade em refinar todos os parâmetros simultaneamente, especialmente se a inicialização da população for desfavorável.
+
+### Estabilidade Pós-Convergência
+
+Após encontrar uma solução satisfatória, o algoritmo demonstrou grande estabilidade. No Input 2, após atingir o fitness de ``0.4646`` na geração 459, o AG manteve esse valor rigorosamente constante até a geração 499. Isso comprova que a estratégia de substituição adotada é eficaz para preservar o material genético de elite, garantindo uma convergência estável e segura para o resultado final.
 
 &nbsp;
 
 ## ⛔ Limitações do Programa
 
+O sistema apresenta algumas restrições decorrentes da implementação atual e das escolhas de design para visualização em terminal:
+
+### 1. Limitação Espacial (Visualização)
+
+**Matriz de Plotagem:**  
+A visualização gráfica é limitada a uma grade fixa de 40 linhas por 90 colunas.
+
+**Intervalo de Coordenadas:**  
+Apenas pontos dentro do intervalo de X `[-22, 22]` e Y `[-15, 15]` são renderizados na matriz. Pontos ou partes da reta que excedam esses limites não aparecem no gráfico impresso no terminal, embora ainda sejam considerados no cálculo matemático do erro.
+
+### 2. Restrições dos Coeficientes (Espaço de Busca)
+
+**Intervalo de 'a' e 'b':**  
+O algoritmo genético está restrito a buscar o coeficiente angular (`a`) entre `-5.0` e `5.0` e o coeficiente linear (`b`) entre `-10.0` e `10.0`. Se a reta real possuir parâmetros fora desses limites (ex: `b=15.0`), o algoritmo nunca encontrará a solução exata.
+
+**Mutação Limitada:**  
+A variação introduzida pela mutação é de no máximo `±1.0` por ocorrência, o que pode tornar a convergência lenta se o indivíduo estiver muito distante do valor ideal e a taxa de mutação não for alta o suficiente.
+
+### 3. Resolução e Precisão Visual
+
+**Discretização:**  
+A plotagem utiliza caracteres (`char`), o que causa uma perda de precisão visual (arredondamento para o inteiro mais próximo na grade). Dois pontos muito próximos podem ocupar a mesma célula na matriz.
+
+**Sobreposição:**  
+Caso um ponto do dataset coincida com a posição da reta, o símbolo do ponto (`'o'`) ou da reta (`'*'` ou `'.'`) será sobreposto conforme a ordem de chamada das funções, podendo ocultar informações visualmente.
+
 &nbsp;
 
 ## 🏁 Considerações Finais
 
+O desenvolvimento deste projeto permitiu aplicar, na prática, conceitos fundamentais da disciplina de Algoritmos e Estruturas de Dados I, integrando conhecimentos da linguagem C com técnicas de otimização inspiradas em processos evolutivos. A implementação do algoritmo genético mostrou-se eficiente para o ajuste de uma função linear, apresentando excelente desempenho em cenários com baixo ruído e resultados satisfatórios mesmo na presença de outliers e maior dispersão dos dados. Os experimentos realizados evidenciaram a capacidade do algoritmo de convergir para valores próximos da reta de referência, especialmente no coeficiente angular, além de demonstrar a influência direta da qualidade do dataset no desempenho final do modelo.
+
+Além dos resultados obtidos, o projeto foi importante para consolidar conhecimentos essenciais de programação, como uso de structs, vetores, ponteiros, alocação dinâmica de memória, modularização do código e manipulação de arquivos. Também foi possível analisar, de forma prática, o comportamento do algoritmo ao longo das gerações, suas limitações frente a dados altamente dispersos e o impacto das escolhas de implementação no processo de convergência. De maneira geral, o trabalho cumpriu os objetivos propostos, proporcionando uma experiência aplicada tanto em estruturas de dados quanto em técnicas heurísticas de busca e otimização.
