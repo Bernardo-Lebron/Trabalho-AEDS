@@ -235,8 +235,8 @@ Os testes foram divididos em três cenários distintos para avaliar a robustez d
 O algoritmo apresentou a melhor performance de aproximação, com uma evolução de aptidão consistente.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e888da9b-9764-47ba-8792-2369f345a206" width="300" />
-  <img src="https://github.com/user-attachments/assets/4e1acfea-2dc8-4eaa-a768-0be553e72fd6" width="300" />
+  <img src="https://github.com/user-attachments/assets/e888da9b-9764-47ba-8792-2369f345a206" width="400" />
+  <img src="https://github.com/user-attachments/assets/4e1acfea-2dc8-4eaa-a768-0be553e72fd6" width="400" />
 </p>
 
 **Fitness e Erro:**  
@@ -255,8 +255,8 @@ Com pontos muito próximos à reta original, o algoritmo convergiu com certa pre
 **Comportamento:**  
 A presença de ruídos e outliers elevou o erro residual em comparação ao primeiro teste, refletindo-se em uma aptidão menor.
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/2e396602-4218-43af-8c0c-5722c43e87ab" width="300"/>
-    <img src="https://github.com/user-attachments/assets/68daa03a-2f46-4ddb-a8ed-5e1e5eb49dd8" width="300"/>
+    <img src="https://github.com/user-attachments/assets/2e396602-4218-43af-8c0c-5722c43e87ab" width="400"/>
+    <img src="https://github.com/user-attachments/assets/68daa03a-2f46-4ddb-a8ed-5e1e5eb49dd8" width="400"/>
 </p>
 
 **Fitness e Erro:**  
@@ -276,8 +276,8 @@ Mesmo com interferências, o algoritmo demonstrou robustez ao manter o coeficien
 Este dataset apresentou o maior desafio, com pontos significativamente distantes da reta de referência.
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/90595d25-c984-40c7-9ab7-7b849bd879d3" width="300"/>
-    <img src="https://github.com/user-attachments/assets/945a105b-e9c3-4fb9-a6bc-9e09b8cc4cee" width="300"/>
+    <img src="https://github.com/user-attachments/assets/90595d25-c984-40c7-9ab7-7b849bd879d3" width="400"/>
+    <img src="https://github.com/user-attachments/assets/945a105b-e9c3-4fb9-a6bc-9e09b8cc4cee" width="400"/>
 
 </p>
 
