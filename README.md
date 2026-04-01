@@ -187,12 +187,13 @@ O programa imprime dois gráficos ASCII coloridos no terminal:
 
 
 
-1. **Antes da evolução:** os pontos de entrada `o` e a reta original `.`
-<img width="600" height="500" alt="Captura de tela de 2026-03-31 17-11-11" src="https://github.com/user-attachments/assets/35058861-30a5-4732-9b80-9b2a53d541a1" />
+1. **Antes da evolução:** os pontos de entrada `o` (azul) e a reta original `.` (verde)
+<img width="600" height="500" alt="Captura de tela de 2026-04-01 09-53-53" src="https://github.com/user-attachments/assets/f0888c46-1ca2-424b-903a-c4380e430dfb" />
+
 
 3. **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
 
-<img width="600" height="500" alt="Captura de tela de 2026-03-31 17-11-44" src="https://github.com/user-attachments/assets/151ee148-4de0-49c3-b0c5-2a15d2e7bc2c" />
+<img width="600" height="500" alt="Captura de tela de 2026-04-01 09-54-28" src="https://github.com/user-attachments/assets/81b0e571-2c41-482c-abb6-edac561328d9" />
 
 &nbsp;
 
