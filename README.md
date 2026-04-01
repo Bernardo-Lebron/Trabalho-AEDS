@@ -357,9 +357,4 @@ Caso um ponto do dataset coincida com a posição da reta, o símbolo do ponto (
 
 ## 🏁 Considerações Finais
 
-Este trabalho demonstrou na prática como um Algoritmo Genético simplificado é capaz de resolver um problema de ajuste de parâmetros de forma eficiente, com uma implementação modular e de baixo custo computacional. As principais lições obtidas foram:
-
-- A função de fitness baseada no inverso do erro direciona consistentemente a busca para soluções melhores.
-- A taxa de mutação de 50% mostrou-se adequada para manter diversidade sem impedir a convergência.
-- A modularização em `ag.c` e `matriz.c` facilita a manutenção e o entendimento do código.
-- A análise de complexidade confirma que o custo total é **O(G·m·n)**, linear em todos os parâmetros de configuração.
+A SER IMPLEMENTADA
