@@ -37,6 +37,8 @@ int main() {
 
     char matriz[LINHAS][COLUNAS];
 
+    printf(COR_VERDE "\n. = reta original (%.2f x + %.2f)\n" COR_RESET, valor_a, valor_b);
+    printf(COR_AZUL "o = pontos originais (dados de entrada)\n" COR_RESET);
     desenhar_matriz(matriz);
     plotar_funcao(matriz, valor_a, valor_b);
     plotar_pontos(matriz, pontos_x, pontos_y, n);
@@ -50,7 +52,7 @@ int main() {
         return 1;
     }
     
-    srand(time(NULL));
+    srand(44);
     inicializar_populacao(populacao, m);
     avaliar_populacao(populacao, m, pontos_x, pontos_y, n);
 
@@ -84,8 +86,9 @@ int main() {
     plotar_funcao_char(matriz2, valor_a, valor_b, '.');          
     plotar_funcao_char(matriz2, populacao[melhores[0]].a, populacao[melhores[0]].b, '*');
     plotar_pontos(matriz2, pontos_x, pontos_y, n);
-    printf("\n. = reta original (%.2f x + %.2f)\n", valor_a, valor_b);
-    printf("* = reta encontrada pelo AG (%.4f x + %.4f)\n", populacao[melhores[0]].a, populacao[melhores[0]].b);
+    printf(COR_VERDE "\n. = reta original (%.2f x + %.2f)\n" COR_RESET, valor_a, valor_b);
+    printf(COR_VERMELHO "* = reta encontrada pelo AG (%.4f x + %.4f)\n" COR_RESET, populacao[melhores[0]].a, populacao[melhores[0]].b);
+    printf(COR_AZUL "o = pontos originais (dados de entrada)\n" COR_RESET);
     imprimir_matriz(matriz2);
     
     free(pontos_x);

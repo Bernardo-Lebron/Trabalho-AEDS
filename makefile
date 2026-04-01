@@ -1,20 +1,40 @@
-CC     := gcc
-CFLAGS := -Wall -Wextra -std=c17 -I./include
-NAME   := programa
+CXX      := -gcc
+CXXFLAGS := -Wall -Wextra -Werror
+LDFLAGS  := -lstdc++ -lm
+BUILD    := ./build
+OBJ_DIR  := $(BUILD)/objects
+APP_DIR  := $(BUILD)/
+TARGET   := app
+INCLUDE  := -Iinclude/
+SRC      :=  $(wildcard src/*.c)
 
-SRCS := src/main.c src/matriz.c src/ag.c
-OBJS := $(SRCS:.c=.o)
+OBJECTS := $(SRC:%.cpp=$(OBJ_DIR)/%.o)
 
-$(NAME): $(OBJS)
-	$(CC) $(CFLAGS) -o $@ $^ -lm
+all: build $(APP_DIR)/$(TARGET)
 
-%.o: %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+$(OBJ_DIR)/%.o: %.cpp
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) $(INCLUDE) -o $@ -c $<
 
-run: $(NAME)
-	./$(NAME)
+$(APP_DIR)/$(TARGET): $(OBJECTS)
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) $(INCLUDE) $(LDFLAGS) -o $(APP_DIR)/$(TARGET) $(OBJECTS)
+
+.PHONY: all build clean debug release run
+
+build:
+	@mkdir -p $(APP_DIR)
+	@mkdir -p $(OBJ_DIR)
+
+debug: CXXFLAGS += -DDEBUG -g
+debug: all
+
+release: CXXFLAGS += -O3
+release: all
 
 clean:
-	rm -f $(OBJS) $(NAME)
+	-@rm -rvf $(OBJ_DIR)/*
+	-@rm -rvf $(APP_DIR)/*
 
-.PHONY: clean run
+run:
+	./$(BUILD)/$(TARGET)

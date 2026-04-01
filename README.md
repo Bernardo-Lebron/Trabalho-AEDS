@@ -1,155 +1,130 @@
 # Algoritmo Genético para Ajuste de Função Linear
 
-Implementação de um Algoritmo Genético (AG) simplificado para ajuste de parâmetros de uma função linear y = ax + b 
+Implementação de um Algoritmo Genético simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
 a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disciplina de Algoritmos e Estruturas de Dados I — CEFET-MG.
+
+&nbsp;
 
 ## 📋 Sumário
 
-- Objetivos e Motivação
+- O que é um Algoritmo Genético?
+- Estrutura do Projeto
+- Objetivos
 - Descrição do Problema
-- Estruturas de Dados
+- Estrutura de Dados
 - Etapas do Algoritmo
 - Análise de Complexidade
-- Estrutura do Projeto
 - Formato de Entrada e Saída
 - Compilação e Execução
 - Experimentos e Resultados
-- Discussão sobre o Comportamento do Erro
+- Discussão sobre o Comportamento 
+- Limitações do Programa
 - Considerações Finais
 
-## 🎯 Objetivos e Motivação
+&nbsp;
 
-<p>O objetivo deste trabalho é implementar um Algoritmo Genético (AG) simplificado capaz de estimar os parâmetros <code>a</code> e <code>b</code> de uma
-função linear <code> ŷ = ax + b </code>, encontrando a reta que melhor se ajusta a um conjunto de pontos bidimensionais fornecidos como entrada.
-</p>
-<p>Cada indivíduo da população representa uma solução candidata — uma combinação de (a, b) avaliada pelo Erro Médio Absoluto (MAE) em
-relação aos pontos reais. Ao longo das gerações, as soluções são selecionadas, recombinadas e mutadas, simulando um processo 
-evolutivo que conduz a população a retas cada vez mais próximas da ideal.
-</p>
-<p>Além do objetivo computacional, o projeto aplica na prática conceitos centrais da disciplina: alocação dinâmica de memória, 
-modularização em C, análise de complexidade e implementação de heurísticas de otimização — incluindo a análise do comportamento 
-do algoritmo sob diferentes cenários, como dados com ruído e presença de outliers.
-</p>
+## 🤔 O que é um Algoritmo Genético?
 
-## 📐 Descrição do Problema
+Algoritmos Genéticos (AG) pertencem à classe das meta-heurísticas de busca e otimização, inspirados nos princípios da seleção natural. A ideia central é manter uma população de soluções candidatas que evoluem ao longo de gerações, combinando as melhores soluções e introduzindo variações aleatórias para explorar o espaço de busca.
 
-Dado um conjunto de observações:
+Cada solução candidata é chamada de indivíduo, e sua qualidade é medida por uma função de fitness — quanto maior o fitness, melhor a solução. A cada geração, os melhores indivíduos são selecionados para gerar novos indivíduos via crossover (combinação de parâmetros) e mutação (variação aleatória), substituindo os piores da população.
 
-```
-D = {(x₁, y₁), (x₂, y₂), ..., (xₙ, yₙ)}
-```
+Neste trabalho, o foco não está na teoria evolutiva em si, mas na forma como os conceitos de vetores, ponteiros, structs e modularização em C são aplicados para implementar esse processo de forma eficiente.
 
-cada indivíduo da população representa uma reta candidata `ŷ = ax + b`. O erro de um indivíduo é medido como a discrepância vertical média entre os pontos reais e os valores estimados pela reta.
+&nbsp;
 
-### Função de Erro (MAE)
+## 📂 Estrutura do Projeto
 
-Para cada indivíduo `(a, b)`:
-
-```
-eᵢ = yᵢ - ŷᵢ = yᵢ - (a·xᵢ + b)
-
-MAE = (1/n) · Σ |eᵢ|
+```bash
+.
+├── build/
+│   ├── objects/     # Arquivos objeto (.o) gerados na compilação
+│   └── app          # Executável final do programa
+├── include/
+│   ├── ag.h         # Declarações, structs e constantes do algoritmo genético
+│   └── matriz.h     # Declarações e constantes da visualização
+├── src/
+│   ├── ag.c         # Implementação das funções do algoritmo genético
+│   ├── main.c       # Ponto de entrada, leitura de dados e ciclo evolutivo
+│   └── matriz.c     # Funções de visualização gráfica no terminal
+├── input.dat        # Arquivo de entrada com os dados
+├── output.dat       # Arquivo de saída gerado a cada execução
+├── makefile         # Script de compilação e automação
+└── README.md        # Documentação do projeto
 ```
 
-### Função de Fitness
+&nbsp;
+
+## 🎯 Objetivos
+
+O objetivo deste projeto é aplicar um algoritmo genético para encontrar os coeficientes de uma reta que melhor se ajusta a um conjunto de pontos amostrais. Para isso, o algoritmo busca minimizar o erro entre os valores reais e os valores estimados pela função linear, utilizando processos evolutivos como seleção, cruzamento e mutação.
+
+Além da análise do comportamento do algoritmo, o projeto também tem como objetivo aplicar e consolidar recursos da linguagem C, como **estruturas (`struct`)**, **ponteiros**, **alocação dinâmica de memória**, **funções modulares**, **vetores** e **manipulação de arquivos**, reforçando conceitos fundamentais de programação.
+
+&nbsp;
+
+## 🧩 Descrição do Problema
+
+Dado um conjunto de pontos ``D = {(x1,y1), (x2,y2), ..., (xn,yn)}``,  o objetivo é encontrar os parâmetros ``a`` (coeficiente angular) e ``b`` (coeficiente linear) de uma reta da forma ``ŷ = ax + b`` que melhor se ajuste a esses pontos.
+
+Cada indivíduo da população representa uma reta candidata, definida por um par **(a, b)**. A qualidade de cada solução é avaliada por meio do **Erro Absoluto Médio (MAE)**, calculado pela expressão:
 
 ```
-fitness = 1 / (1 + MAE)
+MAE = (1/n) * Σ |yi - (a*xi + b)|
 ```
 
-Quanto menor o erro, mais próximo de `1` é o fitness. Indivíduos com fitness maior têm melhor adaptação ao conjunto de dados.
+O MAE foi escolhido por fornecer uma medida clara e proporcional da diferença entre os valores reais e os valores estimados pela reta, permitindo avaliar com precisão a qualidade do ajuste.
 
+O valor obtido pelo MAE é então utilizado no cálculo da função de fitness, responsável por determinar a aptidão de cada indivíduo na população:
 
-## 🗂 Estruturas de Dados
+```
+fitness = 1.0 / (1.0 + MAE)
+```
 
-### Indivíduo (`Individuo`)
+Dessa forma, quanto menor o valor do erro, maior será o fitness do indivíduo, aumentando suas chances de ser selecionado nas próximas gerações.
 
-Cada indivíduo da população é representado por uma `struct` contendo os parâmetros da reta candidata e seu fitness:
+&nbsp;
+
+## 💿 Estruturas de Dados
+
+### Indivíduo
+
+Cada solução candidata é representada pela seguinte estrutura:
 
 ```c
 typedef struct {
     float a;        // coeficiente angular
     float b;        // coeficiente linear
-    float fitness;  // qualidade do indivíduo
+    float fitness;  // qualidade da solução (calculada a partir do erro)
 } Individuo;
 ```
 
 ### População
 
-A população é armazenada como um **vetor dinâmico de `m` indivíduos**, alocado via `malloc`:
+A população é um vetor de m indivíduos alocado dinamicamente:
 
 ```c
 Individuo *populacao = malloc(m * sizeof(Individuo));
 ```
 
-Essa estrutura equivale a uma matriz `m × 3` (campos `a`, `b`, `fitness`), em que cada linha corresponde a um indivíduo.
+Cada posição do vetor armazena os parâmetros a e b e o valor de fitness correspondente, equivalendo a uma linha de uma matriz m × 2 com vetor auxiliar de fitness integrado.
 
-### Pontos do Conjunto de Dados
+### Conjunto de pontos
 
-Os pontos de entrada são armazenados em dois vetores separados de floats:
+Os pontos de entrada são armazenados em dois vetores alocados dinamicamente:
 
 ```c
 float *pontos_x = malloc(n * sizeof(float));
-float *pontos_y  = malloc(n * sizeof(float));
+float *pontos_y = malloc(n * sizeof(float));
 ```
 
-### Limites dos Parâmetros
+&nbsp;
 
-Os limites de busca para `a` e `b` são definidos como constantes no cabeçalho `ag.h`:
+## 📝 Etapas do Algoritmo
 
-| Parâmetro | Mínimo | Máximo |
-|-----------|--------|--------|
-| `a`       | -5.0   | +5.0   |
-| `b`       | -10.0  | +10.0  |
+A SER IMPLEMENTADA
 
-
-## ⚙️ Etapas do Algoritmo
-
-### 1. Inicialização
-
-A população inicial é gerada com valores aleatórios dentro dos limites definidos para `a` e `b`:
-
-```c
-populacao[i].a = A_MIN + ((float)rand() / RAND_MAX) * (A_MAX - A_MIN);
-populacao[i].b = B_MIN + ((float)rand() / RAND_MAX) * (B_MAX - B_MIN);
-```
-
-### 2. Avaliação
-
-Para cada indivíduo, calcula-se o MAE em relação a todos os `n` pontos e o fitness correspondente. Essa etapa é executada uma vez na inicialização e ao final de cada geração.
-
-### 3. Seleção
-
-Os `k = 6` melhores indivíduos são selecionados com base no fitness (seleção por ranking). O algoritmo percorre a população marcando os já selecionados, garantindo a escolha dos `k` mais aptos sem repetição.
-
-### 4. Crossover
-
-A cada 2 pais dentre os 6 selecionados, é gerado 1 filho pela combinação dos parâmetros:
-
-```
-Pai 1: (a₁, b₁)
-Pai 2: (a₂, b₂)
-Filho: (a₁, b₂)   ← herda 'a' do pai 1 e 'b' do pai 2
-```
-
-O filho substitui o **pior indivíduo** da população atual, mas somente se seu fitness for superior ao do pior.
-
-### 5. Mutação
-
-Com probabilidade `TAXA_MUTACAO = 0.5`, um indivíduo aleatório da população sofre uma pequena perturbação `δ ∈ [-1, 1]` em `a`, `b` ou em ambos:
-
-```c
-populacao[indice].a += delta;  // onde == 0
-populacao[indice].b += delta;  // onde == 1
-// ou ambos                    // onde == 2
-```
-
-Os valores são clipados aos limites definidos após a mutação.
-
-### 6. Repetição por G Gerações
-
-O ciclo **Seleção → Crossover → Mutação → Avaliação** se repete por `G` gerações. A cada iteração, o melhor indivíduo da geração é registrado no arquivo de saída.
-
+&nbsp;
 
 ## 📊 Análise de Complexidade
 
@@ -164,25 +139,11 @@ O ciclo **Seleção → Crossover → Mutação → Avaliação** se repete por 
 | **Ciclo por geração**   | **O(m·n)**   | Dominado pela avaliação da população                                   |
 | **Total (G gerações)**  | **O(G·m·n)** | G repetições do ciclo completo                                         |
 
-Para a configuração padrão (`n=30`, `m=20`, `G=500`): **300.000 operações de avaliação**, o que é computacionalmente leve e executa em tempo desprezível.
+Para os parâmetros padrão (`G = 500`, `m = 20`, `n = 30`), o total é de aproximadamente **300.000 operações**, resultando em tempo de execução de frações de segundo.
 
+O crescimento do algoritmo é linear em relação a cada parâmetro. Assim, dobrar o número de gerações (`G`), o tamanho da população (`m`) ou a quantidade de pontos (`n`) implica, aproximadamente, dobrar o tempo de execução. Configurações como `G = 100000` ou `m = 1000` podem resultar em execuções significativamente mais lentas, pois a complexidade escala diretamente com esses valores.
 
-## 📁 Estrutura do Projeto
-
-```
-.
-├── include/
-│   ├── ag.h          # Constantes, tipos e protótipos do AG
-│   └── matriz.h      # Constantes e protótipos da visualização
-├── src/
-│   ├── main.c        # Ponto de entrada e fluxo principal
-│   ├── ag.c          # Implementação do Algoritmo Genético
-│   └── matriz.c      # Implementação da visualização ASCII
-├── input.dat         # Arquivo de entrada com os pontos
-├── output.dat        # Arquivo de saída gerado na execução
-└── Makefile          # Script de compilação
-```
-
+&nbsp;
 
 ## 📥 Formato de Entrada e Saída
 
@@ -218,88 +179,184 @@ A reta alvo utilizada nos testes foi `f(x) = 0.50x + 2.30`.
 A cada geração, é registrada uma linha com os dados do melhor indivíduo:
 
 ```
-| Geracao   0:  Fitness = 0.3421   |   Erro = 1.9230   |   a = 1.2341   |   b = -3.1200   |
-| Geracao   1:  Fitness = 0.4102   |   Erro = 1.4372   |   a = 0.8910   |   b =  1.4500   |
+| Geracao   0:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
+| Geracao   1:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
 ...
-| Geracao 499:  Fitness = 0.9871   |   Erro = 0.0131   |   a = 0.5003   |   b =  2.2987   |
+| Geracao 499:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
 ```
 
 ### Saída Visual — Terminal
 
 O programa imprime dois gráficos ASCII coloridos no terminal:
 
-1. **Antes da evolução:** os pontos de entrada `o` e a reta original `.`
-2. **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
 
+
+ **Antes da evolução:** os pontos de entrada `o` (azul) e a reta original `.` (verde)
+
+<img width="500" height="500" alt="Captura de tela de 2026-04-01 12-16-48" src="https://github.com/user-attachments/assets/8090bcbd-2069-48ea-b685-cbb3da494e48" />
+
+&nbsp;
+
+
+ **Após a evolução:** a reta original `.` (verde), a reta encontrada pelo AG `*` (vermelho) e os pontos `o` (azul)
+
+<img width="500" height="500" alt="Captura de tela de 2026-04-01 12-17-05" src="https://github.com/user-attachments/assets/b77f7b4f-eb00-4a20-b710-1690d40846fb" />
+
+
+&nbsp;
 
 ## 🔧 Compilação e Execução
 
+
 > ⚠️ **Requisito:** ambiente Linux (Ubuntu ou Zorin). Necessário ter `gcc` e `make` instalados.
 
-### Compilar
+Os exemplos disponibilizados possuem um arquivo Makefile que realiza todo o procedimento de compilação e execução. Para tanto, temos as seguintes diretrizes de execução:
 
-```bash
-make
-```
+| Comando                |  Função                                                                                           |                     
+| -----------------------| ------------------------------------------------------------------------------------------------- |
+|  `make clean`          | Apaga a última compilação realizada contida na pasta build                                        |
+|  `make`                | Executa a compilação do programa utilizando o gcc, e o resultado vai para a pasta build           |
+|  `make run`            | Executa o programa da pasta build após a realização da compilação                                 |
 
-### Compilar e executar
+&nbsp;
 
-```bash
-make run
-```
-
-### Limpar arquivos gerados
-
-```bash
-make clean
-```
-
-### Compilação manual (alternativa)
-
-```bash
-gcc -Wall -Wextra -std=c17 -I./include -o programa src/main.c src/matriz.c src/ag.c -lm
-./programa
-```
 
 ## 🧪 Experimentos e Resultados
 
-Foram realizados testes com a configuração padrão do `input.dat`:
+Foram realizados múltiplos experimentos variando as configurações do algoritmo e o dataset utilizado. A reta real usada como referência em todos os experimentos foi ``y = 0.5x + 2.3``.
 
-- **Reta alvo:** `f(x) = 0.50x + 2.30`
-- **Pontos:** 30 observações, incluindo 9 pontos com ruído (fora da tendência linear)
-- **Configuração:** `m = 20` indivíduos, `G = 500` gerações
+Os testes foram divididos em três cenários distintos para avaliar a robustez do algoritmo frente a ruídos e dispersões:
 
-### Resultado Típico
+&nbsp;
 
-| Métrica          | Valor encontrado |
-|------------------|-----------------|
-| Coeficiente `a`  | ≈ 0.50          |
-| Coeficiente `b`  | ≈ 2.30          |
-| MAE final        | < 0.10          |
-| Fitness final    | > 0.90          |
+### Input 1 (Baixo Ruído):
 
-O AG consegue convergir para valores muito próximos da reta original mesmo com a presença de pontos ruidosos no conjunto de dados, demonstrando a robustez da abordagem heurística.
+**Comportamento:**  
+O algoritmo apresentou a melhor performance de aproximação, com uma evolução de aptidão consistente.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e888da9b-9764-47ba-8792-2369f345a206" width="500" />
+  <img src="https://github.com/user-attachments/assets/4e1acfea-2dc8-4eaa-a768-0be553e72fd6" width="500" />
+</p>
+
+**Fitness e Erro:**  
+Atingiu um ``Fitness de 0.9277`` e um ``Erro de 0.0780``.
+
+**Resultado Final:**  
+Os coeficientes encontrados foram ``a = 0.4997`` e ``b = 2.2634``.
+
+**Conclusão:**  
+Com pontos muito próximos à reta original, o algoritmo convergiu com certa precisão para os parâmetros reais (``a=0.5, b=2.3``).
+
+&nbsp;
+
+### Input 2 (Ruído Médio e Outliers):
+
+**Comportamento:**  
+A presença de ruídos e outliers elevou o erro residual em comparação ao primeiro teste, refletindo-se em uma aptidão menor.
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/2e396602-4218-43af-8c0c-5722c43e87ab" width="500"/>
+    <img src="https://github.com/user-attachments/assets/68daa03a-2f46-4ddb-a8ed-5e1e5eb49dd8" width="500"/>
+</p>
+
+**Fitness e Erro:**  
+O sistema estabilizou com um ``Fitness de 0.4646`` e um ``Erro de 1.1526``.
+
+**Resultado Final:**  
+Os valores obtidos foram ``a = 0.4931`` e ``b = 2.2768``.
+
+**Conclusão:**  
+Mesmo com interferências, o algoritmo demonstrou robustez ao manter o coeficiente angular (``a``) muito próximo do ideal, embora o fitness reduzido indique o esforço do modelo para acomodar os pontos dispersos.
+
+&nbsp;
+
+### Input 3 (Alta Dispersão):
+
+**Comportamento:**  
+Este dataset apresentou o maior desafio, com pontos significativamente distantes da reta de referência.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/90595d25-c984-40c7-9ab7-7b849bd879d3" width="500"/>
+    <img src="https://github.com/user-attachments/assets/945a105b-e9c3-4fb9-a6bc-9e09b8cc4cee" width="500"/>
+
+</p>
+
+**Fitness e Erro:**  
+Resultou no menor desempenho, com ``Fitness de 0.1574`` e ``Erro de 5.3517``.
+
+**Resultado Final:**  
+Os parâmetros encontrados foram ``a = 0.4550`` e ``b = -0.2759``.
+
+**Conclusão:**  
+A alta dispersão impediu uma recuperação precisa do coeficiente linear (``b``), resultando em um fitness baixo que reflete a dificuldade de ajuste linear em dados com variância extrema.
+
+## Resumo Comparativo dos Resultados Finais
+
+| Dataset | Fitness Final | Erro Final | Valor de a (Ref: 0.5) | Valor de b (Ref: 2.3) |
+|----------|--------------:|-----------:|----------------------:|----------------------:|
+| Input 1  | 0.9277        | 0.0780     | 0.4997                | 2.2634                |
+| Input 2  | 0.4646        | 1.1526     | 0.4931                | 2.2768                |
+| Input 3  | 0.1574        | 5.3517     | 0.4550                | -0.2759               |
 
 
-## 📈 Discussão sobre o Comportamento do Erro
+&nbsp;
 
-Ao longo das gerações, observa-se o seguinte padrão típico de evolução:
+## 📈 Discussão sobre o Comportamento
 
-- **Gerações iniciais (0–50):** queda acentuada do erro, pois a população está distribuída aleatoriamente no espaço de busca e os operadores genéticos rapidamente eliminam as soluções mais distantes da reta ideal.
+### Estagnação e Saltos de Evolução
 
-- **Gerações intermediárias (50–300):** a taxa de melhoria desacelera. A população começa a convergir em torno de uma região promissora do espaço `(a, b)`, e as mutações passam a ter papel fundamental para escapar de possíveis ótimos locais.
+Em todas as execuções, observou-se que o algoritmo permanece estável por longas sequências de gerações, evoluindo apenas quando a mutação introduz uma variação benéfica. No Input 1, por exemplo, o fitness permaneceu estagnado em ``0.4128`` da geração 31 até a 92, saltando para ``0.6705`` apenas na geração 93. Esse comportamento é característico de AGs onde a evolução depende da exploração do espaço de busca via mutação para escapar de platôs de otimização local.
 
-- **Gerações finais (300–500):** o erro se estabiliza em valores baixos, com pequenas oscilações introduzidas pela mutação. A `TAXA_MUTACAO = 0.5` mantém diversidade suficiente para que o algoritmo não fique preso em um único ponto.
+### Sensibilidade ao Ruído e Outliers
 
-A presença de pontos ruidosos (fora da tendência linear) eleva o piso mínimo do erro, o que é esperado: o MAE mede o desvio médio em relação a *todos* os pontos, incluindo os outliers. Ainda assim, o AG encontra a reta que melhor representa o comportamento *global* do conjunto.
+O algoritmo demonstrou alta sensibilidade à qualidade dos dados de entrada. No Input 1 (baixo ruído), o fitness atingiu o excelente patamar de ``0.9277``. Já no Input 2, a presença de ruídos e outliers limitou o fitness máximo a ``0.4646``. Como a função de aptidão busca minimizar o erro médio, dados muito dispersos impedem que o fitness se aproxime de 1.0, mesmo que a reta encontrada represente bem a tendência central dos pontos.
 
----
+### Dinâmica da Mutação e Regressões
+
+A mutação atuou como o motor da melhoria, mas também causou regressões temporárias, simulando um comportamento biológico real. No Input 1, observou-se o fitness cair de ``0.8206`` (geração 152) para ``0.8204`` (geração 153). A resiliência do algoritmo permitiu a recuperação rápida, saltando para ``0.8901`` na geração 156. A estratégia de substituir apenas o pior indivíduo garantiu que essas mutações prejudiciais não descartassem as melhores soluções já encontradas.
+
+### Impacto da Dispersão Extrema (Input 3)
+
+O Input 3 revelou os limites do modelo frente a dados com alta variância. O fitness estabilizou em um valor muito baixo (``0.1574``), e o coeficiente linear final (``-0.2759``) distanciou-se significativamente do valor real (``2.3``). Isso indica que, em cenários de alta dispersão, a pressão seletiva pode ter dificuldade em refinar todos os parâmetros simultaneamente, especialmente se a inicialização da população for desfavorável.
+
+### Estabilidade Pós-Convergência
+
+Após encontrar uma solução satisfatória, o algoritmo demonstrou grande estabilidade. No Input 2, após atingir o fitness de ``0.4646`` na geração 459, o AG manteve esse valor rigorosamente constante até a geração 499. Isso comprova que a estratégia de substituição adotada é eficaz para preservar o material genético de elite, garantindo uma convergência estável e segura para o resultado final.
+
+&nbsp;
+
+## ⛔ Limitações do Programa
+
+O sistema apresenta algumas restrições decorrentes da implementação atual e das escolhas de design para visualização em terminal:
+
+### 1. Limitação Espacial (Visualização)
+
+**Matriz de Plotagem:**  
+A visualização gráfica é limitada a uma grade fixa de 40 linhas por 90 colunas.
+
+**Intervalo de Coordenadas:**  
+Apenas pontos dentro do intervalo de X `[-22, 22]` e Y `[-15, 15]` são renderizados na matriz. Pontos ou partes da reta que excedam esses limites não aparecem no gráfico impresso no terminal, embora ainda sejam considerados no cálculo matemático do erro.
+
+### 2. Restrições dos Coeficientes (Espaço de Busca)
+
+**Intervalo de 'a' e 'b':**  
+O algoritmo genético está restrito a buscar o coeficiente angular (`a`) entre `-5.0` e `5.0` e o coeficiente linear (`b`) entre `-10.0` e `10.0`. Se a reta real possuir parâmetros fora desses limites (ex: `b=15.0`), o algoritmo nunca encontrará a solução exata.
+
+**Mutação Limitada:**  
+A variação introduzida pela mutação é de no máximo `±1.0` por ocorrência, o que pode tornar a convergência lenta se o indivíduo estiver muito distante do valor ideal e a taxa de mutação não for alta o suficiente.
+
+### 3. Resolução e Precisão Visual
+
+**Discretização:**  
+A plotagem utiliza caracteres (`char`), o que causa uma perda de precisão visual (arredondamento para o inteiro mais próximo na grade). Dois pontos muito próximos podem ocupar a mesma célula na matriz.
+
+**Sobreposição:**  
+Caso um ponto do dataset coincida com a posição da reta, o símbolo do ponto (`'o'`) ou da reta (`'*'` ou `'.'`) será sobreposto conforme a ordem de chamada das funções, podendo ocultar informações visualmente.
+
+&nbsp;
 
 ## 🏁 Considerações Finais
 
-Este trabalho demonstrou na prática como um Algoritmo Genético simplificado é capaz de resolver um problema de ajuste de parâmetros de forma eficiente, com uma implementação modular e de baixo custo computacional. As principais lições obtidas foram:
+O desenvolvimento deste projeto permitiu aplicar, na prática, conceitos fundamentais da disciplina de Algoritmos e Estruturas de Dados I, integrando conhecimentos da linguagem C com técnicas de otimização inspiradas em processos evolutivos. A implementação do algoritmo genético mostrou-se eficiente para o ajuste de uma função linear, apresentando excelente desempenho em cenários com baixo ruído e resultados satisfatórios mesmo na presença de outliers e maior dispersão dos dados. Os experimentos realizados evidenciaram a capacidade do algoritmo de convergir para valores próximos da reta de referência, especialmente no coeficiente angular, além de demonstrar a influência direta da qualidade do dataset no desempenho final do modelo.
 
-- A função de fitness baseada no inverso do erro direciona consistentemente a busca para soluções melhores.
-- A taxa de mutação de 50% mostrou-se adequada para manter diversidade sem impedir a convergência.
-- A modularização em `ag.c` e `matriz.c` facilita a manutenção e o entendimento do código.
-- A análise de complexidade confirma que o custo total é **O(G·m·n)**, linear em todos os parâmetros de configuração.
+Além dos resultados obtidos, o projeto foi importante para consolidar conhecimentos essenciais de programação, como uso de structs, vetores, ponteiros, alocação dinâmica de memória, modularização do código e manipulação de arquivos. Também foi possível analisar, de forma prática, o comportamento do algoritmo ao longo das gerações, suas limitações frente a dados altamente dispersos e o impacto das escolhas de implementação no processo de convergência. De maneira geral, o trabalho cumpriu os objetivos propostos, proporcionando uma experiência aplicada tanto em estruturas de dados quanto em técnicas heurísticas de busca e otimização.
