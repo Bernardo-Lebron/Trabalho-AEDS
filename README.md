@@ -2,7 +2,7 @@
 
 # Algoritmo Genético para Ajuste de Função Linear
 
-Implementação de um Algoritmo Genético simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
+Implementação de um Algoritmo Genético (AG) simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
 a um conjunto de pontos fornecidos como entrada. Trabalho de aquecimento da disciplina de Algoritmos e Estruturas de Dados I — CEFET-MG.
 
 &nbsp;
