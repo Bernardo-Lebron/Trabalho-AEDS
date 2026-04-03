@@ -1,4 +1,5 @@
-<img width="2172" height="548" alt="image" src="https://github.com/user-attachments/assets/0c329355-c17a-46b4-b7ca-58ef457d95f4" />
+<img width="1200" height="300" alt="image" src="https://github.com/user-attachments/assets/13058450-0c25-422a-a6e0-4ad93a94a369" />
+
 
 # Algoritmo Genético para Ajuste de Função Linear
 
