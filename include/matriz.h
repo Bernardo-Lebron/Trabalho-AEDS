@@ -19,4 +19,4 @@ void plotar_pontos(char matriz[LINHAS][COLUNAS], float *px, float *py, int n);
 void imprimir_matriz(char matriz[LINHAS][COLUNAS]);
 void plotar_funcao_char(char matriz[LINHAS][COLUNAS], float a, float b, char simbolo);
 
-#endif //MATRIZ_H
+#endif // MATRIZ_H

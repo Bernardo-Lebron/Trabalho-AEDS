@@ -1,500 +1,500 @@
-| Geracao   0:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   1:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   2:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   3:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   4:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   5:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   6:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   7:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   8:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao   9:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao  10:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao  11:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao  12:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao  13:  Fitness = 0.1913   |   Erro =   4.2278   |   a = 0.8290   |   b =  1.4268   |
-| Geracao  14:  Fitness = 0.1958   |   Erro =   4.1070   |   a = 0.8290   |   b =  2.0751   |
-| Geracao  15:  Fitness = 0.1976   |   Erro =   4.0608   |   a = 0.8290   |   b =  2.4214   |
-| Geracao  16:  Fitness = 0.1976   |   Erro =   4.0608   |   a = 0.8290   |   b =  2.4214   |
-| Geracao  17:  Fitness = 0.2438   |   Erro =   3.1011   |   a = 0.7183   |   b =  1.4268   |
-| Geracao  18:  Fitness = 0.2499   |   Erro =   3.0016   |   a = 0.7183   |   b =  2.2634   |
-| Geracao  19:  Fitness = 0.2499   |   Erro =   3.0016   |   a = 0.7183   |   b =  2.2634   |
-| Geracao  20:  Fitness = 0.2499   |   Erro =   3.0016   |   a = 0.7183   |   b =  2.2634   |
-| Geracao  21:  Fitness = 0.3069   |   Erro =   2.2584   |   a = 0.3057   |   b =  1.4268   |
-| Geracao  22:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  23:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  24:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  25:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  26:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  27:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  28:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  29:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  30:  Fitness = 0.3082   |   Erro =   2.2450   |   a = 0.3057   |   b =  2.2634   |
-| Geracao  31:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  32:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  33:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  34:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  35:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  36:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  37:  Fitness = 0.3550   |   Erro =   1.8171   |   a = 0.3679   |   b =  2.2634   |
-| Geracao  38:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  39:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  40:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  41:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  42:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  43:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  44:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  45:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  46:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  47:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  48:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  49:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  50:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  51:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  52:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  53:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  54:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  55:  Fitness = 0.3553   |   Erro =   1.8143   |   a = 0.3679   |   b =  2.2210   |
-| Geracao  56:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  57:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  58:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  59:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  60:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  61:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  62:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  63:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  64:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  65:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  66:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  67:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  68:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  69:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  70:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  71:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  72:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  73:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  74:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  75:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  76:  Fitness = 0.3550   |   Erro =   1.8165   |   a = 0.3679   |   b =  1.5859   |
-| Geracao  77:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  78:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  79:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  80:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  81:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  82:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  83:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  84:  Fitness = 0.3564   |   Erro =   1.8058   |   a = 0.3679   |   b =  2.0935   |
-| Geracao  85:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  86:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  87:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  88:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  89:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  90:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  91:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  92:  Fitness = 0.3570   |   Erro =   1.8008   |   a = 0.3679   |   b =  1.9229   |
-| Geracao  93:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  94:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  95:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  96:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  97:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  98:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao  99:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 100:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 101:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 102:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 103:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 104:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 105:  Fitness = 0.4028   |   Erro =   1.4826   |   a = 0.5461   |   b =  2.0935   |
-| Geracao 106:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 107:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 108:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 109:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 110:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 111:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 112:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 113:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 114:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 115:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 116:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 117:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 118:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 119:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 120:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 121:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 122:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 123:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 124:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 125:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 126:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 127:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 128:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 129:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 130:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 131:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 132:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 133:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 134:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 135:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 136:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 137:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 138:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 139:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 140:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 141:  Fitness = 0.4409   |   Erro =   1.2679   |   a = 0.5204   |   b =  2.1625   |
-| Geracao 142:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 143:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 144:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 145:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 146:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 147:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 148:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 149:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 150:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 151:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 152:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 153:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 154:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 155:  Fitness = 0.4388   |   Erro =   1.2787   |   a = 0.5204   |   b =  2.0935   |
-| Geracao 156:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 157:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 158:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 159:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 160:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 161:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 162:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 163:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 164:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 165:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 166:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 167:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 168:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 169:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 170:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 171:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 172:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 173:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 174:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 175:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 176:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 177:  Fitness = 0.4497   |   Erro =   1.2239   |   a = 0.5105   |   b =  2.0935   |
-| Geracao 178:  Fitness = 0.4524   |   Erro =   1.2104   |   a = 0.5105   |   b =  2.2755   |
-| Geracao 179:  Fitness = 0.4524   |   Erro =   1.2104   |   a = 0.5105   |   b =  2.2755   |
-| Geracao 180:  Fitness = 0.4524   |   Erro =   1.2104   |   a = 0.5105   |   b =  2.2755   |
-| Geracao 181:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 182:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 183:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 184:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 185:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 186:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 187:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 188:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 189:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 190:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 191:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 192:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 193:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 194:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 195:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 196:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 197:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 198:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 199:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 200:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 201:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 202:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 203:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 204:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 205:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 206:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 207:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 208:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 209:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 210:  Fitness = 0.4507   |   Erro =   1.2187   |   a = 0.5105   |   b =  2.3354   |
-| Geracao 211:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 212:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 213:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 214:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 215:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 216:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 217:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 218:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 219:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 220:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 221:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 222:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 223:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 224:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 225:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 226:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 227:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 228:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 229:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 230:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 231:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 232:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 233:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 234:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 235:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 236:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 237:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 238:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 239:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 240:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 241:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 242:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 243:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 244:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 245:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 246:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 247:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 248:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 249:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 250:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 251:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 252:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 253:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 254:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 255:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 256:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 257:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 258:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 259:  Fitness = 0.4515   |   Erro =   1.2150   |   a = 0.5105   |   b =  2.1379   |
-| Geracao 260:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 261:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 262:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 263:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 264:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 265:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 266:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 267:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 268:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 269:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 270:  Fitness = 0.4511   |   Erro =   1.2167   |   a = 0.5105   |   b =  2.1293   |
-| Geracao 271:  Fitness = 0.4524   |   Erro =   1.2105   |   a = 0.5105   |   b =  2.2768   |
-| Geracao 272:  Fitness = 0.4524   |   Erro =   1.2105   |   a = 0.5105   |   b =  2.2768   |
-| Geracao 273:  Fitness = 0.4524   |   Erro =   1.2105   |   a = 0.5105   |   b =  2.2768   |
-| Geracao 274:  Fitness = 0.4524   |   Erro =   1.2105   |   a = 0.5105   |   b =  2.2768   |
-| Geracao 275:  Fitness = 0.4524   |   Erro =   1.2105   |   a = 0.5105   |   b =  2.2768   |
-| Geracao 276:  Fitness = 0.4594   |   Erro =   1.1765   |   a = 0.4997   |   b =  2.1293   |
-| Geracao 277:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 278:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 279:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 280:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 281:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 282:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 283:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 284:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 285:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 286:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 287:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 288:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 289:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 290:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 291:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 292:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 293:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 294:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 295:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 296:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 297:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 298:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 299:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 300:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 301:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 302:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 303:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 304:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 305:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 306:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 307:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 308:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 309:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 310:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 311:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 312:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 313:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 314:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 315:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 316:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 317:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 318:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 319:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 320:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 321:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 322:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 323:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 324:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 325:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 326:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 327:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 328:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 329:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 330:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 331:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 332:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 333:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 334:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 335:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 336:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 337:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 338:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 339:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 340:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 341:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 342:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 343:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 344:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 345:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 346:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 347:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 348:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 349:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 350:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 351:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 352:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 353:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 354:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 355:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 356:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 357:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 358:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 359:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 360:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 361:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 362:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 363:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 364:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 365:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 366:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 367:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 368:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 369:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 370:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 371:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 372:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 373:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 374:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 375:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 376:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 377:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 378:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 379:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 380:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 381:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 382:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 383:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 384:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 385:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 386:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 387:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 388:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 389:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 390:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 391:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 392:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 393:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 394:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 395:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 396:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 397:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 398:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 399:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 400:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 401:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 402:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 403:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 404:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 405:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 406:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 407:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 408:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 409:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 410:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 411:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 412:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 413:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 414:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 415:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 416:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 417:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 418:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 419:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 420:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 421:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 422:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 423:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 424:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 425:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 426:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 427:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 428:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 429:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 430:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 431:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 432:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 433:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 434:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 435:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 436:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 437:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 438:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 439:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 440:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 441:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 442:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 443:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 444:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 445:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 446:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 447:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 448:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 449:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 450:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 451:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 452:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 453:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 454:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 455:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 456:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 457:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 458:  Fitness = 0.4613   |   Erro =   1.1677   |   a = 0.4997   |   b =  2.2768   |
-| Geracao 459:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 460:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 461:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 462:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 463:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 464:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 465:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 466:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 467:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 468:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 469:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 470:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 471:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 472:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 473:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 474:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 475:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 476:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 477:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 478:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 479:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 480:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 481:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 482:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 483:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 484:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 485:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 486:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 487:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 488:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 489:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 490:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 491:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 492:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 493:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 494:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 495:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 496:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 497:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 498:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
-| Geracao 499:  Fitness = 0.4646   |   Erro =   1.1526   |   a = 0.4931   |   b =  2.2768   |
+| Geracao   0 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   1 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   2 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   3 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   4 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   5 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   6 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   7 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   8 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao   9 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao  10 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao  11 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao  12 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao  13 | Fitness = 0.1913 | Erro = 4.2278 | a = 0.8290 | b = 1.4268 |
+| Geracao  14 | Fitness = 0.1958 | Erro = 4.1070 | a = 0.8290 | b = 2.0751 |
+| Geracao  15 | Fitness = 0.1976 | Erro = 4.0608 | a = 0.8290 | b = 2.4214 |
+| Geracao  16 | Fitness = 0.1976 | Erro = 4.0608 | a = 0.8290 | b = 2.4214 |
+| Geracao  17 | Fitness = 0.2438 | Erro = 3.1011 | a = 0.7183 | b = 1.4268 |
+| Geracao  18 | Fitness = 0.2499 | Erro = 3.0016 | a = 0.7183 | b = 2.2634 |
+| Geracao  19 | Fitness = 0.2499 | Erro = 3.0016 | a = 0.7183 | b = 2.2634 |
+| Geracao  20 | Fitness = 0.2499 | Erro = 3.0016 | a = 0.7183 | b = 2.2634 |
+| Geracao  21 | Fitness = 0.3069 | Erro = 2.2584 | a = 0.3057 | b = 1.4268 |
+| Geracao  22 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  23 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  24 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  25 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  26 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  27 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  28 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  29 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  30 | Fitness = 0.3082 | Erro = 2.2450 | a = 0.3057 | b = 2.2634 |
+| Geracao  31 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  32 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  33 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  34 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  35 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  36 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  37 | Fitness = 0.3550 | Erro = 1.8171 | a = 0.3679 | b = 2.2634 |
+| Geracao  38 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  39 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  40 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  41 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  42 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  43 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  44 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  45 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  46 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  47 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  48 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  49 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  50 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  51 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  52 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  53 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  54 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  55 | Fitness = 0.3553 | Erro = 1.8143 | a = 0.3679 | b = 2.2210 |
+| Geracao  56 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  57 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  58 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  59 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  60 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  61 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  62 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  63 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  64 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  65 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  66 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  67 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  68 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  69 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  70 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  71 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  72 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  73 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  74 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  75 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  76 | Fitness = 0.3550 | Erro = 1.8165 | a = 0.3679 | b = 1.5859 |
+| Geracao  77 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  78 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  79 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  80 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  81 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  82 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  83 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  84 | Fitness = 0.3564 | Erro = 1.8058 | a = 0.3679 | b = 2.0935 |
+| Geracao  85 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  86 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  87 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  88 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  89 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  90 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  91 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  92 | Fitness = 0.3570 | Erro = 1.8008 | a = 0.3679 | b = 1.9229 |
+| Geracao  93 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  94 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  95 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  96 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  97 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  98 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao  99 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 100 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 101 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 102 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 103 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 104 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 105 | Fitness = 0.4028 | Erro = 1.4826 | a = 0.5461 | b = 2.0935 |
+| Geracao 106 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 107 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 108 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 109 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 110 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 111 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 112 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 113 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 114 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 115 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 116 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 117 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 118 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 119 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 120 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 121 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 122 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 123 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 124 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 125 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 126 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 127 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 128 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 129 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 130 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 131 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 132 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 133 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 134 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 135 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 136 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 137 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 138 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 139 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 140 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 141 | Fitness = 0.4409 | Erro = 1.2679 | a = 0.5204 | b = 2.1625 |
+| Geracao 142 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 143 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 144 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 145 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 146 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 147 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 148 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 149 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 150 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 151 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 152 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 153 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 154 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 155 | Fitness = 0.4388 | Erro = 1.2787 | a = 0.5204 | b = 2.0935 |
+| Geracao 156 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 157 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 158 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 159 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 160 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 161 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 162 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 163 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 164 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 165 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 166 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 167 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 168 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 169 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 170 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 171 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 172 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 173 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 174 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 175 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 176 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 177 | Fitness = 0.4497 | Erro = 1.2239 | a = 0.5105 | b = 2.0935 |
+| Geracao 178 | Fitness = 0.4524 | Erro = 1.2104 | a = 0.5105 | b = 2.2755 |
+| Geracao 179 | Fitness = 0.4524 | Erro = 1.2104 | a = 0.5105 | b = 2.2755 |
+| Geracao 180 | Fitness = 0.4524 | Erro = 1.2104 | a = 0.5105 | b = 2.2755 |
+| Geracao 181 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 182 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 183 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 184 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 185 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 186 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 187 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 188 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 189 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 190 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 191 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 192 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 193 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 194 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 195 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 196 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 197 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 198 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 199 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 200 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 201 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 202 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 203 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 204 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 205 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 206 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 207 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 208 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 209 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 210 | Fitness = 0.4507 | Erro = 1.2187 | a = 0.5105 | b = 2.3354 |
+| Geracao 211 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 212 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 213 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 214 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 215 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 216 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 217 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 218 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 219 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 220 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 221 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 222 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 223 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 224 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 225 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 226 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 227 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 228 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 229 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 230 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 231 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 232 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 233 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 234 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 235 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 236 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 237 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 238 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 239 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 240 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 241 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 242 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 243 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 244 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 245 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 246 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 247 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 248 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 249 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 250 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 251 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 252 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 253 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 254 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 255 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 256 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 257 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 258 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 259 | Fitness = 0.4515 | Erro = 1.2150 | a = 0.5105 | b = 2.1379 |
+| Geracao 260 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 261 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 262 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 263 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 264 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 265 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 266 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 267 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 268 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 269 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 270 | Fitness = 0.4511 | Erro = 1.2167 | a = 0.5105 | b = 2.1293 |
+| Geracao 271 | Fitness = 0.4524 | Erro = 1.2105 | a = 0.5105 | b = 2.2768 |
+| Geracao 272 | Fitness = 0.4524 | Erro = 1.2105 | a = 0.5105 | b = 2.2768 |
+| Geracao 273 | Fitness = 0.4524 | Erro = 1.2105 | a = 0.5105 | b = 2.2768 |
+| Geracao 274 | Fitness = 0.4524 | Erro = 1.2105 | a = 0.5105 | b = 2.2768 |
+| Geracao 275 | Fitness = 0.4524 | Erro = 1.2105 | a = 0.5105 | b = 2.2768 |
+| Geracao 276 | Fitness = 0.4594 | Erro = 1.1765 | a = 0.4997 | b = 2.1293 |
+| Geracao 277 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 278 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 279 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 280 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 281 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 282 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 283 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 284 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 285 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 286 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 287 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 288 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 289 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 290 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 291 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 292 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 293 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 294 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 295 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 296 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 297 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 298 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 299 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 300 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 301 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 302 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 303 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 304 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 305 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 306 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 307 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 308 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 309 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 310 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 311 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 312 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 313 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 314 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 315 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 316 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 317 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 318 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 319 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 320 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 321 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 322 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 323 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 324 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 325 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 326 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 327 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 328 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 329 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 330 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 331 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 332 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 333 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 334 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 335 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 336 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 337 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 338 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 339 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 340 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 341 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 342 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 343 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 344 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 345 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 346 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 347 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 348 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 349 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 350 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 351 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 352 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 353 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 354 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 355 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 356 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 357 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 358 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 359 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 360 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 361 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 362 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 363 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 364 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 365 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 366 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 367 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 368 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 369 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 370 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 371 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 372 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 373 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 374 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 375 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 376 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 377 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 378 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 379 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 380 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 381 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 382 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 383 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 384 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 385 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 386 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 387 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 388 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 389 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 390 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 391 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 392 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 393 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 394 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 395 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 396 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 397 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 398 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 399 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 400 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 401 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 402 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 403 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 404 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 405 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 406 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 407 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 408 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 409 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 410 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 411 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 412 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 413 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 414 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 415 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 416 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 417 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 418 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 419 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 420 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 421 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 422 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 423 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 424 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 425 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 426 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 427 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 428 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 429 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 430 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 431 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 432 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 433 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 434 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 435 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 436 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 437 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 438 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 439 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 440 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 441 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 442 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 443 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 444 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 445 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 446 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 447 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 448 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 449 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 450 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 451 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 452 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 453 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 454 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 455 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 456 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 457 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 458 | Fitness = 0.4613 | Erro = 1.1677 | a = 0.4997 | b = 2.2768 |
+| Geracao 459 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 460 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 461 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 462 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 463 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 464 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 465 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 466 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 467 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 468 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 469 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 470 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 471 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 472 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 473 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 474 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 475 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 476 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 477 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 478 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 479 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 480 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 481 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 482 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 483 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 484 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 485 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 486 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 487 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 488 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 489 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 490 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 491 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 492 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 493 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 494 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 495 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 496 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 497 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 498 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |
+| Geracao 499 | Fitness = 0.4646 | Erro = 1.1526 | a = 0.4931 | b = 2.2768 |

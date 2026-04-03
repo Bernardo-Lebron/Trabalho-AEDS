@@ -22,4 +22,4 @@ void crossover(Individuo *populacao, int m, int *melhores, float *pontos_x, floa
 void mutacao(Individuo *populacao, int m);
 void substituir_pior(Individuo *populacao, int m, Individuo filho);
 
-#endif //AG_H
+#endif // AG_H
