@@ -1,3 +1,5 @@
+<img width="2172" height="548" alt="image" src="https://github.com/user-attachments/assets/0c329355-c17a-46b4-b7ca-58ef457d95f4" />
+
 # Algoritmo Genético para Ajuste de Função Linear
 
 Implementação de um Algoritmo Genético simplificado para ajuste de parâmetros de uma função linear `y = ax + b` 
@@ -121,8 +123,37 @@ float *pontos_y = malloc(n * sizeof(float));
 &nbsp;
 
 ## 📝 Etapas do Algoritmo
+ 
+O ciclo evolutivo é executado por G gerações e pode ser dividido nas seguintes etapas:
 
-A SER IMPLEMENTADA
+1. **Leitura dos Dados e Inicialização**  
+O programa lê o arquivo `input.dat` para obter os parâmetros `n`, `m` e `G`, seguidos das coordenadas dos `n` pontos. Esses pontos são armazenados em dois vetores dinâmicos (`pontos_x` e `pontos_y`). Em seguida, a população de `m` indivíduos é alocada e inicializada com valores aleatórios de `a` (entre `A_MIN` e `A_MAX`) e `b` (entre `B_MIN` e `B_MAX`) por meio da função `inicializar_populacao`.
+
+2. **Avaliação Inicial (`avaliar_populacao`)**  
+Antes do ciclo evolutivo começar, cada indivíduo da população tem seu fitness calculado. Para isso, `calcular_erro` percorre todos os `n` pontos e computa o MAE entre os valores reais e os previstos pela reta `ŷ = ax + b`. O resultado é transformado em fitness pela expressão `1.0 / (1.0 + MAE)`.
+
+3. **Seleção dos Melhores (`selecao_melhores`)**  
+A cada geração, ``selecao_melhores`` é chamada duas vezes: antes do crossover, para identificar os pais da geração atual, e após a reavaliação, para atualizar o vetor ``melhores`` com os índices mais aptos já considerando os filhos inseridos e as mutações aplicadas. Em ambas as chamadas, os ``k = 6`` indivíduos com maior fitness são identificados por busca sequencial, marcando os já escolhidos para evitar repetição.
+
+4. **Cruzamento / Crossover (`crossover`)**  
+Os 6 melhores são combinados em 3 pares consecutivos (`melhores[0]` com `melhores[1]`, `melhores[2]` com `melhores[3]`, `melhores[4]` com `melhores[5]`). Para cada par, um filho é gerado herdando o coeficiente angular `a` do primeiro pai e o coeficiente linear `b` do segundo. O filho é inserido na população apenas se seu fitness for superior ao do pior indivíduo atual, substituindo-o via `substituir_pior`.
+
+5. **Mutação (`mutacao`)**  
+Com probabilidade definida por `TAXA_MUTACAO = 0.5`, um indivíduo aleatório da população tem um de seus coeficientes (`a` ou `b`) perturbado por um valor `delta` sorteado no intervalo `[-1.0, +1.0]`. O resultado é limitado ao espaço de busca definido pelas constantes `A_MIN`, `A_MAX`, `B_MIN` e `B_MAX`, prevenindo que indivíduos se afastem do domínio válido.
+
+6. **Nova Avaliação e Registro**  
+Após cruzamento e mutação, a população é reavaliada por ``avaliar_populacao``. Em seguida, ``selecao_melhores`` é chamada novamente para atualizar o vetor ``melhores``, garantindo que o índice ``melhores[0]`` aponte para o melhor indivíduo considerando todas as alterações da geração. Os dados desse indivíduo — geração, fitness, erro, ``a`` e ``b`` — são então gravados no arquivo ``output.dat`` com formatação alinhada.
+
+7. **Visualização Final**  
+Ao término das `G` gerações, o programa plota dois gráficos ASCII coloridos no terminal: o estado inicial (reta original e pontos) e o estado final (reta original, reta encontrada pelo AG e pontos), permitindo comparação visual imediata do resultado.
+
+O fluxo completo pode ser resumido como:  
+
+<p align="center">
+    <strong>Inicializar → Avaliar → [Selecionar → Cruzar → Mutar → Avaliar → Registrar] × G → Visualizar</strong>
+</p>
+
+
 
 &nbsp;
 
@@ -357,4 +388,24 @@ Caso um ponto do dataset coincida com a posição da reta, o símbolo do ponto (
 
 ## 🏁 Considerações Finais
 
-A SER IMPLEMENTADA
+Este trabalho apresentou a implementação de um Algoritmo Genético simplificado para o ajuste de uma função linear a um conjunto de pontos amostrais. Os experimentos realizados com três datasets de ruído crescente confirmaram o comportamento esperado do algoritmo: boa convergência em dados limpos, robustez razoável na presença de outliers e dificuldade de ajuste preciso em cenários de alta dispersão. No geral, o AG demonstrou ser uma abordagem eficaz para o problema proposto, encontrando coeficientes próximos aos valores reais mesmo sem nenhuma garantia matemática de convergência, apoiando-se exclusivamente na pressão seletiva e na exploração aleatória do espaço de busca.  
+
+Do ponto de vista da linguagem C, o projeto permitiu aplicar de forma integrada os principais recursos estudados na disciplina. A população foi representada como um vetor de structs alocado dinamicamente com `malloc`, os dados de entrada foram manipulados via ponteiros passados entre funções modulares, e o controle do ciclo evolutivo foi feito inteiramente com arrays e aritmética direta, sem dependência de bibliotecas externas além de `stdlib.h` e `math.h`. A separação entre os módulos `ag.c`, `matriz.c` e `main.c`, com suas respectivas interfaces em `.h`, reforçou boas práticas de organização e reaproveitamento de código.  
+
+Como possíveis melhorias, o algoritmo poderia se beneficiar de um crossover mais sofisticado, como a combinação convexa dos coeficientes dos pais em vez da herança direta de um único parâmetro por progenitor. A seleção por torneio ou roleta substituiria o ranqueamento fixo atual, introduzindo maior diversidade genética. Uma taxa de mutação adaptativa, que decresce conforme o fitness do melhor indivíduo se estabiliza, também reduziria o risco de estagnação em platôs. Por fim, estender o modelo para suportar funções polinomiais ou com mais parâmetros seria um passo natural para ampliar a aplicabilidade do programa.
+
+&nbsp;
+
+
+## 👤 Autor do Projeto
+
+<img src="https://github.com/user-attachments/assets/926e02b5-f7db-4a97-a220-f5b7b650d477" width="150">
+
+Projeto desenvolvido por **Bernardo Lebron**  
+Estudante de **Engenharia de Computação – CEFET-MG**
+
+### 💻 Ambiente de Desenvolvimento
+
+- **Sistema Operacional:** Zorin OS (Linux)
+- **Compilador:** GCC 13.3.0
+- **Hardware:** Intel(R) Core(TM) Ultra 7 155H @ 4.80GHz, 16GB RAM, SSD 512GB, Intel Arc Graphics integrada (Galaxy Book4 Pro).
